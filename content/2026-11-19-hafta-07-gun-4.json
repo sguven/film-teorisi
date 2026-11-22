@@ -1,0 +1,70 @@
+{
+  "hafta": 7,
+  "gun": 4,
+  "tarih": "2026-11-19",
+  "tur": "ders",
+  "baslik": "Gunning I — Atraksiyon sineması",
+  "tek_cumle": "Tom Gunning’e göre erken sinema “henüz hikâye anlatmayı beceremeyen ilkel bir sinema” değil, seyirciye doğrudan bir şey <i>gösteren</i>, onu şaşırtmayı hedefleyen başka türden bir sinemaydı: atraksiyon sineması (<i>cinema of attractions</i>).",
+  "bolumler": [
+    {
+      "baslik": "Anlatım",
+      "html": "<p><b>Neye karşı çıkıyor?</b> 1970’lere kadar sinema tarihleri aynı hikâyeyi anlatırdı: 1895’te kamera icat edilir, ilk yıllarda sinema sabit kameralı, beceriksiz ve “tiyatro gibi”dir; sonra Griffith gibi ustalar kurguyu, yakın çekimi, paralel anlatımı “keşfeder” ve sinema nihayet kendi dilini bulur. Bu anlatıda erken filmler bir bebeklik dönemidir; değerleri, ancak sonradan gelecek olanın taslağı oldukları ölçüde vardır. Bu bakışa teleolojik (<i>teleological</i>; tarihi, varılan bir hedefe doğru ilerleyiş olarak okuyan) tarih yazımı denir.</p><p>1978’de Brighton’da yapılan FIAF kongresinde arşivciler ve araştırmacılar 1900–1906 arası yüzlerce filmi yan yana izledi. Bu karşılaşmanın ardından Gunning ve André Gaudreault gibi tarihçiler bir şeyi fark etti: bu filmler başarısız birer anlatı denemesi değildi; başka bir amaca hizmet ediyorlardı. Gunning’in 1986 tarihli makalesi bu fikre bir isim verir.</p><p><b>Temel iddia.</b> Yaklaşık 1906–07’ye kadar sinemaya hâkim olan şey anlatı değil, <i>gösterme</i>dir. Atraksiyon sineması seyirciye bir hikâyenin içine girmesini değil, bir şeye <i>bakmasını</i> teklif eder: bir trenin gelişi, bir hileli çekimle kaybolan bir adam, bir dansçının dönen eteği, büyüyen bir yüz. Gunning bunu kısaca şöyle özetler: bu sinema, seyircinin dikkatini doğrudan çekip uyandırmayı ve merakını tatmin etmeyi amaçlayan bir sinemadır.</p><p>Gunning terimi bilinçli olarak Sergey Eisenstein’dan ödünç alır. Eisenstein 1920’lerde “atraksiyonlar montajı”ndan (<i>montage of attractions</i> / <i>монтаж аттракционов</i>) söz ederken seyirciyi duygusal ve duyusal olarak sarsan, sirk ve panayır gösterilerinden alınmış şok anlarını kastediyordu. Gunning’in seçimi bir işarettir: erken sinema bir eksiklik değil, avangardın sonradan bilinçli olarak geri çağıracağı bir güçtür.</p><p><b>Teşhirci sinema.</b> Gunning’in en keskin ayrımı şudur: klasik anlatı sineması röntgenci (<i>voyeuristic</i>) bir konum kurar. Seyirci karanlıkta, görünmeden, kendi kendine kapalı bir dünyayı izler; oyuncular kameraya bakmaz, dünya seyirciyi “bilmiyormuş” gibi yapar. Atraksiyon sineması ise teşhircidir (<i>exhibitionist</i>): seyircinin varlığını kabul eder, ona döner, selam verir, göz kırpar. Oyuncunun kameraya bakması burada bir “hata” değil, sistemin kendisidir. Gunning burada Christian Metz’in sinema seyircisi üzerine düşüncelerine yaslanır; Metz’i programın ilerleyen haftalarında ayrıca okuyacağız.</p><p><b>Zaman ve yapı.</b> Anlatı, olayları bir neden–sonuç zinciriyle bağlar ve seyirciyi “sonra ne olacak?” sorusuyla ileri çeker. Atraksiyon ise ani bir belirme ve kaybolmadır: “İşte şimdi!” der, sonra biter. Bu yüzden atraksiyon filmleri çoğu zaman tek çekimlik, kısa, birbirine eklenebilir numaralardır; vodvil (<i>vaudeville</i>) programında bir hokkabaz ya da akrobat gösterisinin yanına yerleştirilebilirler. Erken sinemanın gösterim ortamı (panayır, vodvil salonu, sunucunun anlattığı gösteriler) bu mantığın parçasıdır.</p><p><b>Atraksiyon anlatının yokluğu değildir.</b> Gunning’in ince noktası budur: erken filmlerde de hikâye kırıntıları vardır, ama onlar çoğu zaman gösterilerin arasını dolduran bir bahanedir. Tersine, 1906 sonrası anlatı sinemasında da atraksiyonlar kaybolmaz; anlatının içine yerleşir, onun hizmetine girer ya da onu bir anlığına durdurur. Yani iki kutup bir “önce/sonra” değil, bir ağırlık değişimidir. Bu ikinci kısım yarının konusu.</p><p><b>Neden önemli?</b> Çünkü sinemanın “özü”nün anlatı olduğu varsayımını sarsar. Sinema hikâye anlatma makinesi olarak değil, bir görme ve şaşırma makinesi olarak doğmuştur; anlatı, sonradan bu makineyi evcilleştiren bir sistemdir. Bu, hem erken filmleri ciddiye almamızı sağlar hem de bugün izlediğimiz pek çok şeyi (gösteri, efekt, “vay” anı) daha iyi anlamamıza yardım eder.</p>"
+    },
+    {
+      "baslik": "Örnek: Le Voyage dans la Lune (Méliès, 1902)",
+      "html": "<p>Filmin en ünlü anı, merminin Ay’ın gözüne saplanmasıdır. Anlatı açısından bakarsak burada gereksiz bir şey var: Ay’a iniş önce uzaydan, dev bir Ay yüzünün gözüne çarpan mermi olarak gösterilir; hemen ardından aynı iniş bu kez Ay yüzeyinden bir kez daha görünür. Klasik kurgu mantığına göre olay iki kez yaşanmış gibidir. Ama atraksiyon mantığında bu bir hata değil: her biri kendi başına seyredilecek bir tablo, ayrı bir “numara”dır. Film boyunca kamera sabit, cepheden, bir sahne seyircisinin konumundadır; dekor, hileli çekim (<i>trick film</i>) ve ani dönüşümler hikâyeden daha önemlidir. Fırlatma sahnesinde kameraya dönüp poz veren kadınlar sırası da teşhirci hitabın açık bir örneğidir: seyircinin orada olduğunu bilirler. Méliès’in kendi sözleri de bu yöndedir; senaryonun onun için büyük ölçüde hileleri sahnelemenin bir vesilesi olduğunu söyler.</p><p>Lumière filmlerine bakarken de aynı soruyu sorun: <i>Bir Trenin Gelişi</i>’nde (<i>L’Arrivée d’un train</i>) bir hikâye mi var, yoksa bir şeyin gözümüzün önünde belirmesinin heyecanı mı?</p>"
+    },
+    {
+      "baslik": "Bağlantı",
+      "html": "<p>Pazartesiden beri okuduğumuz Balázs’ın yakın çekimi ve Epstein’ın fotojenisi, yüzü ve nesneyi “bakılacak bir şey” olarak öne çıkarıyordu; Gunning aynı gösterme gücünü tarihsel bir sinema rejimine dönüştürüyor ve Eisenstein’ın atraksiyonlar montajını sinema öncesi popüler kültüre geri bağlıyor.</p>"
+    }
+  ],
+  "sorular": [
+    "Erken sinemaya “ilkel” (<i>primitive</i>) demek neden sorunludur? Gunning bu etiketin yerine neyi koyar?",
+    "Röntgenci ve teşhirci seyirci konumu arasındaki fark nedir? Oyuncunun kameraya bakması iki sistemde nasıl farklı anlam kazanır?",
+    "Gunning neden özellikle Eisenstein’ın “atraksiyon” kelimesini seçti? Bu seçim erken sinema ile avangard arasında nasıl bir köprü kurar?"
+  ],
+  "soru_baslik": "Bugünün 3 sorusu",
+  "gozlem": "Bugün izlediğin bir reklamı, bir sosyal medya videosunu ya da bir film fragmanını seç. Kendine iki şey sor: (1) Bu görüntü bana bir hikâye mi anlatıyor, yoksa bir şey mi gösteriyor? (2) Bana doğrudan dönüyor mu (kameraya bakış, “bak!” diyen bir hareket, ani bir efekt)? Atraksiyon anını tek cümleyle not et.",
+  "terimler": [
+    {
+      "tr": "Atraksiyon sineması",
+      "en": "cinema of attractions",
+      "tanim": "Anlatıdan çok seyirciye doğrudan bir şey göstermeye ve onu şaşırtmaya dayanan, yaklaşık 1906–07’ye kadar baskın olan sinema anlayışı."
+    },
+    {
+      "tr": "Atraksiyonlar montajı",
+      "en": "montage of attractions",
+      "orijinal": "монтаж аттракционов",
+      "tanim": "Eisenstein’ın seyirciyi duyusal ve duygusal şok anlarıyla etkilemeyi amaçlayan kurgu ve sahneleme anlayışı."
+    },
+    {
+      "tr": "Teşhirci sinema",
+      "en": "exhibitionist cinema",
+      "tanim": "Seyircinin varlığını kabul eden, ona doğrudan dönen ve kendini gösteren sinema."
+    },
+    {
+      "tr": "Röntgenci konum",
+      "en": "voyeuristic position",
+      "tanim": "Seyircinin, kendisini fark etmeyen kapalı bir kurmaca dünyayı görünmeden izlediği klasik anlatı sineması konumu."
+    },
+    {
+      "tr": "Hileli film",
+      "en": "trick film",
+      "tanim": "Durdur-değiştir, üst üste baskı gibi tekniklerle kaybolma ve dönüşüm gösteren erken dönem film türü."
+    },
+    {
+      "tr": "Teleolojik tarih yazımı",
+      "en": "teleological historiography",
+      "tanim": "Geçmişi, sonradan ulaşılan bir “olgun” biçime doğru ilerleyen basamaklar olarak okuyan tarih anlayışı."
+    }
+  ],
+  "filmler": [
+    {
+      "ad": "Le Voyage dans la Lune",
+      "yil": 1902,
+      "yonetmen": "Georges Méliès"
+    }
+  ],
+  "yarin": "Gunning’in ikinci yarısı: atraksiyon 1906’dan sonra nereye gitti — anlatı tarafından nasıl “evcilleştirildi”, avangardda ve bugünün efekt sinemasında nasıl yaşamaya devam ediyor?"
+}

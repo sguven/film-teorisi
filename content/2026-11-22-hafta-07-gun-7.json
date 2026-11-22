@@ -1,0 +1,168 @@
+{
+ "hafta": 7,
+ "gun": 7,
+ "tarih": "2026-11-22",
+ "tur": "sinav",
+ "baslik": "Sınav günü — Yüz, fotojeni ve atraksiyon sineması",
+ "tek_cumle": "Bu hafta okuduğumuz üç yazar, sinemanın gücünü hikâye anlatmaktan önce <i>göstermekte</i> buluyor: Balázs yüzde, Epstein büyütülmüş ayrıntıda, Gunning seyirciye doğrudan sunulan gösteride.",
+ "bolumler": [
+  {
+   "baslik": "Haftanın kısa tekrarı",
+   "html": "<p><b>Balázs (Pzt–Sal).</b> Matbaa kültürü insanı “okunur” hâle getirmiş, bedenin ve yüzün ifade gücünü köreltmişti; sinema ise insanı yeniden görünür kılıyor: görünür insan (<i>visible man</i> / <i>der sichtbare Mensch</i>). Bunun asıl aracı yakın çekim (<i>close-up</i>). Yakın çekimde yüzün en küçük kas hareketleri okunur hâle gelir; Balázs buna mikrofizyonomi (<i>microphysiognomy</i>) der. Yalıtılmış bir yüze baktığımızda artık mekânın içinde değiliz; yüz, mekândan bağımsız yeni bir boyut açar. Aynı yüzde birden fazla, hatta çelişen duygu aynı anda görülebilir; sözsüz bir iç konuşma gibi.</p><p><b>Epstein (Çar).</b> Fotojeni (<i>photogénie</i>), bir şeyin, bir varlığın ya da bir ruh hâlinin film tarafından yeniden üretildiğinde ahlaki/ifade değerinin artması demektir. Epstein’a göre bu nitelik yalnızca hareket eden, zaman ve mekânda değişen yönlerde ortaya çıkar. “Büyütme” (<i>Magnification</i> / <i>Grossissement</i>) yazısında yakın çekimi sinemanın ruhu sayar: büyütülmüş bir dudak, bir el, bir nesne gündelik algının kaçırdığını gösterir. Fotojeni tanımlanmaktan çok sezilen bir kavramdır; Epstein bunu bilerek açık bırakır.</p><p><b>Gunning (Per–Cum).</b> Yaklaşık 1906–07’ye kadar erken sinema, anlatıdan çok seyirciye bir şey <i>göstermeye</i> dayanıyordu: atraksiyon sineması (<i>cinema of attractions</i>). Oyuncular kameraya bakar, seyirciyi doğrudan muhatap alır; film teşhirci (<i>exhibitionist</i>) bir tavırla merak uyandırır ve hemen tatmin eder. Gunning terimi Eisenstein’ın “atraksiyonlar montajı” (<i>montage of attractions</i>) fikrinden alır. Lumière (gerçekçilik) ile Méliès (fantezi) karşıtlığını da sorgular: ikisi de anlatıdan çok gösteriye yaslanır. Anlatı sineması baskın olduktan sonra atraksiyon kaybolmaz; müzikallerde, avangartta ve özel efekt sinemasında “evcilleştirilmiş” (<i>tamed</i>) biçimde sürer.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "soru": "Balázs’a göre matbaanın yaygınlaşmasının insan ifadesi üzerindeki etkisi neydi?",
+   "secenekler": [
+    "Yüz ifadelerini zenginleştirdi",
+    "Ruhu “okunur” kıldı, beden ve yüzün ifade gücünü zayıflattı",
+    "Tiyatroyu ortadan kaldırdı",
+    "Görsel kültürü güçlendirdi"
+   ],
+   "dogru": 1,
+   "aciklama": "Balázs’a göre söz/matbaa kültürü ruhu okunur kıldı, yüzün ifade gücünü köreltti."
+  },
+  {
+   "soru": "“Mikrofizyonomi” en iyi hangi tanımla karşılanır?",
+   "secenekler": [
+    "Yüzün en küçük kas hareketlerinin yakın çekimde okunur hâle gelmesi",
+    "Oyuncunun abartılı jestleri",
+    "Kısa kurgu ritmi",
+    "Fotoğrafik grenin dokusu"
+   ],
+   "dogru": 0,
+   "aciklama": "Mikrofizyonomi, yakın çekimde görünen ince yüz hareketlerinin dilidir."
+  },
+  {
+   "soru": "Balázs’a göre yalıtılmış bir yüzün yakın çekimine bakarken ne olur?",
+   "secenekler": [
+    "Mekânı daha iyi kavrarız",
+    "Olay örgüsü hızlanır",
+    "Mekân duygusu çekilir; yüz kendi başına bir boyut açar",
+    "Seyirci karakterle özdeşleşemez"
+   ],
+   "dogru": 2,
+   "aciklama": "Yalıtılmış yüz mekân duygusunu askıya alır, yeni bir boyut açar."
+  },
+  {
+   "soru": "Epstein’a göre fotojeni hangi yönlerde ortaya çıkar?",
+   "secenekler": [
+    "Yalnızca durağan, kompozisyonu güzel nesnelerde",
+    "Hareketli, zaman ve mekânda değişen yönlerde",
+    "Yalnızca diyalogda",
+    "Yalnızca renkli filmde"
+   ],
+   "dogru": 1,
+   "aciklama": "Epstein fotojeniyi yalnızca hareketli, değişen yönlere bağlar."
+  },
+  {
+   "soru": "Epstein yakın çekimi nasıl görür?",
+   "secenekler": [
+    "Anlatıya hizmet eden bir ara plan olarak",
+    "Tiyatrodan devralınmış bir alışkanlık olarak",
+    "Sinemanın ruhu, algıyı büyüten temel araç olarak",
+    "Kaçınılması gereken bir abartı olarak"
+   ],
+   "dogru": 2,
+   "aciklama": "Epstein için yakın çekim sinemanın ruhudur."
+  },
+  {
+   "soru": "Gunning’e göre atraksiyon sineması yaklaşık hangi döneme kadar baskındı?",
+   "secenekler": [
+    "1895–1898",
+    "1906–1907 civarı",
+    "1927 sesli film",
+    "1950’ler"
+   ],
+   "dogru": 1,
+   "aciklama": "Gunning’e göre atraksiyon sineması 1906–07 civarına kadar baskındır."
+  },
+  {
+   "soru": "Atraksiyon sinemasının ayırt edici özelliği hangisidir?",
+   "secenekler": [
+    "Kapalı kurmaca dünya ve görünmez kamera",
+    "Karakter psikolojisine odaklanma",
+    "Seyirciyi doğrudan muhatap alan, teşhirci gösteri",
+    "Paralel kurguyla gerilim"
+   ],
+   "dogru": 2,
+   "aciklama": "Teşhirci, seyirciyi doğrudan muhatap alan sunum belirleyicidir."
+  },
+  {
+   "soru": "Gunning “atraksiyon” terimini nereden alır?",
+   "secenekler": [
+    "Eisenstein’ın “atraksiyonlar montajı”ndan",
+    "Bazin’in gerçekçilik yazılarından",
+    "Griffith’in kurgu tekniğinden",
+    "Lumière kataloglarından"
+   ],
+   "dogru": 0,
+   "aciklama": "Terim Eisenstein’ın “atraksiyonlar montajı”ndan gelir."
+  },
+  {
+   "soru": "Gunning Lumière–Méliès karşıtlığı hakkında ne söyler?",
+   "secenekler": [
+    "Lumière belgeselin, Méliès kurmacanın kesin başlangıcıdır",
+    "İkisi de seyirciye bir şey göstermeye dayanır; karşıtlık abartılıdır",
+    "Méliès anlatı sinemasının ilk ustasıdır",
+    "Lumière filmleri tamamen anlatısaldır"
+   ],
+   "dogru": 1,
+   "aciklama": "Gunning, iki ustanın da gösteriye dayandığını vurgular."
+  },
+  {
+   "soru": "Gunning’e göre anlatı sineması baskın olduktan sonra atraksiyona ne olur?",
+   "secenekler": [
+    "Tamamen yok olur",
+    "Yalnızca belgeselde yaşar",
+    "Evcilleşmiş biçimde müzikal, avangart ve efekt sinemasında sürer",
+    "Sadece televizyona geçer"
+   ],
+   "dogru": 2,
+   "aciklama": "Atraksiyon kaybolmaz, evcilleşmiş biçimde sürer."
+  }
+ ],
+ "soru_baslik": "Kısa cevaplı sorular (müfredattan)",
+ "sorular": [
+  "Balázs’ın “mikrofizyonomi” kavramı nedir? (3–5 cümleyle cevap ver; mümkünse bu haftanın filmlerinden bir örnek ekle.)",
+  "Fotojeni nedir? (3–5 cümleyle cevap ver; mümkünse bu haftanın filmlerinden bir örnek ekle.)",
+  "Atraksiyon sineması anlatı sinemasından nasıl ayrılır? (3–5 cümleyle cevap ver; mümkünse bu haftanın filmlerinden bir örnek ekle.)"
+ ],
+ "analiz": "<p><b>Görev:</b> <i>La Passion de Jeanne d’Arc</i>’ın yüz çekimlerini Balázs’la; <i>Le Voyage dans la Lune</i>’u Gunning’le oku. Son olarak bugünün süper kahraman filmlerinde atraksiyon mantığı olup olmadığını tartış.</p><ul><li><b>Jeanne d’Arc (Balázs):</b> Bir yüz çekimi seç (Falconetti ya da yargıçlardan biri). Yüzde aynı anda hangi duygular okunuyor? Beyaz, boş arka planlar ve mekânın belirsizliği, Balázs’ın “yüz mekânın dışına çıkar” fikriyle nasıl ilişkili?</li><li><b>Méliès (Gunning):</b> Film seni hikâyeyle mi, hilelerle (dönüşümler, kaybolmalar) mi tutuyor? Oyuncuların seyirciye dönük tavrı ve sahne düzeni teşhirci sunumu nasıl gösteriyor?</li><li><b>Bugün:</b> Bir süper kahraman filminden bir sahne seç. Anlatı orada duruyor mu, gösteri öne mi geçiyor? Gunning’in “evcilleşmiş atraksiyon” fikri yeterli mi, yoksa bu filmler anlatıyı tamamen atraksiyona mı tabi kılıyor?</li></ul><p>Uzunluk: 500–800 kelime. En az iki somut sahneye ve haftanın en az üç kavramına başvur.</p><p><b>Cevaplarını bu projede yaz, değerlendireyim.</b></p>",
+ "terimler": [
+  {
+   "tr": "Görünür insan",
+   "en": "visible man",
+   "orijinal": "der sichtbare Mensch",
+   "tanim": "Sinemanın, söz kültürünün gölgelediği beden ve yüz ifadesini yeniden görünür kılması."
+  },
+  {
+   "tr": "Mikrofizyonomi",
+   "en": "microphysiognomy",
+   "tanim": "Yüzün en küçük hareketlerinin yakın çekimle okunur bir dile dönüşmesi."
+  },
+  {
+   "tr": "Fotojeni",
+   "en": "photogénie",
+   "tanim": "Bir şeyin filmle yeniden üretildiğinde ifade değerinin artması; hareketli yönlerde ortaya çıkar."
+  },
+  {
+   "tr": "Büyütme",
+   "en": "magnification",
+   "orijinal": "grossissement",
+   "tanim": "Yakın çekimin ayrıntıyı büyüterek gündelik algının kaçırdığını göstermesi."
+  },
+  {
+   "tr": "Atraksiyon sineması",
+   "en": "cinema of attractions",
+   "tanim": "Anlatıdan çok seyirciye doğrudan bir gösteri sunan erken sinema anlayışı."
+  },
+  {
+   "tr": "Teşhircilik",
+   "en": "exhibitionism",
+   "tanim": "Filmin seyirciyi doğrudan muhatap alıp kendini göstermesi; kameraya bakış bunun işaretidir."
+  }
+ ],
+ "yarin": "Hafta 8 başlıyor: Sovyet montaj kuramına giriş; Eisenstein’ın “atraksiyonlar montajı”nın doğduğu ortama, Kuleshov, Pudovkin ve Vertov’a geçiyoruz."
+}

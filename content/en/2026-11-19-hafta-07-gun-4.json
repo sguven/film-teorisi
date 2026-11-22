@@ -1,0 +1,70 @@
+{
+  "hafta": 7,
+  "gun": 4,
+  "tarih": "2026-11-19",
+  "tur": "ders",
+  "baslik": "Gunning I: the cinema of attractions",
+  "tek_cumle": "For Tom Gunning, early cinema was not “a primitive cinema that had not yet learned to tell stories” but a different kind of cinema, one that <i>showed</i> the spectator something directly and set out to astonish them: the cinema of attractions.",
+  "bolumler": [
+    {
+      "baslik": "Lecture",
+      "html": "<p><b>What is he arguing against?</b> Until the 1970s, film histories all told the same story: the camera is invented in 1895; in the first years cinema is clumsy, its camera fixed, “like theater”; then masters such as Griffith “discover” editing, the close-up, and parallel narration, and cinema at last finds its own language. In this account early films are a period of infancy; they have value only insofar as they are sketches of what is to come. This view is called teleological historiography (reading history as progress toward a goal that is eventually reached).</p><p>At the 1978 FIAF congress in Brighton, archivists and researchers watched hundreds of films from 1900–1906 side by side. After this encounter, historians such as Gunning and André Gaudreault noticed something: these films were not failed attempts at narrative; they served another purpose. Gunning’s 1986 essay gives this idea a name.</p><p><b>The core claim.</b> Until roughly 1906–07, what dominates cinema is not narrative but <i>showing</i>. The cinema of attractions does not invite the spectator to enter a story but to <i>look</i> at something: a train arriving, a man vanishing through a trick shot, a dancer’s whirling skirt, a face growing larger. Gunning sums it up briefly: this is a cinema that aims to grab and arouse the spectator’s attention directly and to satisfy their curiosity.</p><p>Gunning deliberately borrows the term from Sergei Eisenstein. When Eisenstein spoke in the 1920s of the “montage of attractions” (<i>монтаж аттракционов</i>), he meant moments of shock, taken from circus and fairground shows, that jolt the spectator emotionally and sensorially. Gunning’s choice is a signal: early cinema is not a deficiency but a power that the avant-garde would later deliberately call back.</p><p><b>Exhibitionist cinema.</b> Gunning’s sharpest distinction is this: classical narrative cinema sets up a voyeuristic position. The spectator watches, in the dark and unseen, a world closed in on itself; the actors do not look at the camera, and the world pretends “not to know” the spectator is there. The cinema of attractions, by contrast, is exhibitionist: it acknowledges the spectator’s presence, turns toward them, greets them, winks at them. An actor looking at the camera is not a “mistake” here; it is the system itself. Here Gunning draws on Christian Metz’s ideas about the film spectator; we will read Metz separately later in the program.</p><p><b>Time and structure.</b> Narrative links events in a chain of cause and effect and pulls the spectator forward with the question “what happens next?” An attraction, on the other hand, is a sudden appearance and disappearance: it says “Here it is, now!” and then it is over. That is why attraction films are often short, single-shot acts that can be strung together; they could be slotted into a vaudeville program next to a juggler’s or an acrobat’s act. The exhibition setting of early cinema (fairgrounds, vaudeville halls, shows narrated by a lecturer) is part of this logic.</p><p><b>Attraction is not the absence of narrative.</b> This is Gunning’s subtle point: early films also contain scraps of story, but these are often a pretext that fills the gaps between the displays. Conversely, attractions do not disappear in post-1906 narrative cinema; they settle inside the narrative, enter its service, or bring it to a halt for a moment. So the two poles are not a “before/after” but a shift in emphasis. This second part is tomorrow’s topic.</p><p><b>Why does it matter?</b> Because it unsettles the assumption that narrative is the “essence” of cinema. Cinema was born not as a storytelling machine but as a machine for seeing and astonishment; narrative is a system that later tamed this machine. This lets us take early films seriously, and it also helps us better understand much of what we watch today (spectacle, effects, the “wow” moment).</p>"
+    },
+    {
+      "baslik": "Example: Le Voyage dans la Lune (Méliès, 1902)",
+      "html": "<p>The film’s most famous moment is the shell lodging in the Moon’s eye. Seen from the point of view of narrative, there is something redundant here: the landing is first shown from space, as the shell striking the eye of a giant Moon face; immediately afterward the same landing is seen once more, this time from the lunar surface. By the logic of classical editing, it is as if the event happened twice. But in the logic of attractions this is not a mistake: each is a tableau to be watched for its own sake, a separate “act.” Throughout the film the camera is fixed and frontal, in the position of a theater spectator; the sets, the trick shots, and the sudden transformations matter more than the story. The line of women who turn to the camera and pose in the launch scene is also a clear example of exhibitionist address: they know the spectator is there. Méliès’s own words point the same way; he says that for him the scenario was largely a pretext for staging tricks.</p><p>Ask the same question when you look at the Lumière films: in <i>L’Arrivée d’un train</i> (<i>The Arrival of a Train</i>), is there a story, or the thrill of something appearing before our eyes?</p>"
+    },
+    {
+      "baslik": "Connection",
+      "html": "<p>Balázs’s close-up and Epstein’s photogénie, which we have been reading since Monday, brought the face and the object forward as “something to be looked at”; Gunning turns the same power of showing into a historical regime of cinema and ties Eisenstein’s montage of attractions back to the popular culture that came before cinema.</p>"
+    }
+  ],
+  "sorular": [
+    "Why is it problematic to call early cinema “primitive”? What does Gunning put in place of this label?",
+    "What is the difference between the voyeuristic and the exhibitionist spectator position? How does an actor looking at the camera take on a different meaning in each system?",
+    "Why did Gunning choose Eisenstein’s word “attraction” in particular? What kind of bridge does this choice build between early cinema and the avant-garde?"
+  ],
+  "soru_baslik": "Today’s 3 questions",
+  "gozlem": "Pick an ad, a social media video, or a film trailer you watch today. Ask yourself two things: (1) Is this image telling me a story, or showing me something? (2) Does it turn directly toward me (a look at the camera, a gesture that says “look!”, a sudden effect)? Note the moment of attraction in one sentence.",
+  "terimler": [
+    {
+      "tr": "Atraksiyon sineması",
+      "en": "cinema of attractions",
+      "tanim": "An approach to cinema, dominant until roughly 1906–07, based less on narrative than on showing the spectator something directly and astonishing them."
+    },
+    {
+      "tr": "Atraksiyonlar montajı",
+      "en": "montage of attractions",
+      "orijinal": "монтаж аттракционов",
+      "tanim": "Eisenstein’s approach to editing and staging, which aims to affect the spectator through moments of sensory and emotional shock."
+    },
+    {
+      "tr": "Teşhirci sinema",
+      "en": "exhibitionist cinema",
+      "tanim": "Cinema that acknowledges the spectator’s presence, turns directly toward them, and displays itself."
+    },
+    {
+      "tr": "Röntgenci konum",
+      "en": "voyeuristic position",
+      "tanim": "The position of classical narrative cinema, in which the spectator watches, unseen, a closed fictional world that does not notice them."
+    },
+    {
+      "tr": "Hileli film",
+      "en": "trick film",
+      "tanim": "An early film genre that shows disappearances and transformations through techniques such as stop-substitution and superimposition."
+    },
+    {
+      "tr": "Teleolojik tarih yazımı",
+      "en": "teleological historiography",
+      "tanim": "A view of history that reads the past as a series of steps leading toward a “mature” form reached later."
+    }
+  ],
+  "filmler": [
+    {
+      "ad": "Le Voyage dans la Lune",
+      "yil": 1902,
+      "yonetmen": "Georges Méliès"
+    }
+  ],
+  "yarin": "The second half of Gunning: where did the attraction go after 1906? How was it “tamed” by narrative, and how does it live on in the avant-garde and in today’s effects-driven cinema?"
+}
