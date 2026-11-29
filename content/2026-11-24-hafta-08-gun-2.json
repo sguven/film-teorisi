@@ -1,0 +1,74 @@
+{
+  "hafta": 8,
+  "gun": 2,
+  "tarih": "2026-11-24",
+  "tur": "ders",
+  "baslik": "Kuleshov etkisi",
+  "tek_cumle": "Bir çekimin anlamı çekimin içinde değil, yanına konan çekimle kurduğu ilişkidedir; seyirci boşluğu kendi zihniyle doldurur.",
+  "bolumler": [
+    {
+      "baslik": "Anlatım",
+      "html": "<p>Dün Sovyet montaj kuramının genel çerçevesini çizdik: 1920’lerin Sovyet sinemacıları için montaj (<i>montage</i>), çekilmiş görüntüleri sırayla yapıştırmaktan ibaret teknik bir iş değil, sinemanın asıl yaratıcı gücüydü. Bugün bu inancın “laboratuvar kanıtı” sayılan deneye bakıyoruz: Kuleshov etkisi (<i>Kuleshov effect</i>).</p><p>Lev Kuleshov, devrimden hemen sonra Moskova’daki devlet sinema okulunda genç bir hocaydı. Ham film stoğu o kadar kıttı ki öğrencileri çoğu zaman yeni bir şey çekemiyor, eldeki eski filmleri kesip yeniden birleştirerek çalışıyordu. Kuleshov’un atölyesi bu zorunluluğu bir yönteme çevirdi: çekmek yerine birleştirmeyi incelemek.</p><p>Anlatılan biçimiyle deney şöyledir. Çarlık döneminin ünlü oyuncusu Ivan Mozzhukhin’in ifadesiz, nötr bir yakın çekimi (<i>close-up</i>) alınır. Bu aynı çekim üç farklı görüntüyle yan yana getirilir: bir tabak çorba, tabutta yatan bir çocuk, bir divana uzanmış bir kadın. Seyirciye gösterildiğinde, rivayete göre seyirciler oyuncunun “ustalığına” hayran kalır: çorbaya bakarken açlığını, tabuta bakarken derin kederini, kadına bakarken arzusunu ne kadar incelikle oynadığını söylerler. Oysa yüz her üç durumda da aynı yüzdür.</p><p>Buradan çıkan temel iddia şudur: <b>anlam tek tek çekimlerde saklı değildir; iki çekimin çarpışmasından ya da bağlanmasından doğar.</b> Seyirci pasif bir alıcı değildir; ardışık iki görüntü arasında bir neden-sonuç, bir bakış ilişkisi kurar ve duyguyu yüze kendisi yükler. Kuleshov bu yüzden sinemanın “malzemesinin” oyuncunun performansı ya da dekorun zenginliği değil, film şeritleri ve onların düzeni olduğunu savundu.</p><p><b>Neye karşı çıkıyordu?</b> İki şeye. Birincisi, sinemayı tiyatronun kaydı gibi gören anlayışa: kameranın karşısında iyi oynanmış bir sahne varsa iyi film vardır diyen, oyuncuyu merkeze koyan devrim öncesi Rus sinemasına. İkincisi, filmi “gerçeğin kopyası” sayan saf kayıt fikrine. Kuleshov’a göre kamera gerçeği kaydeder ama sinema gerçeği yeniden kurar. Aynı atölyenin bir başka deneyi buna yaratıcı coğrafya (<i>creative geography</i>) adını verdi: Moskova’nın farklı yerlerinde çekilmiş iki oyuncu, araya başka bir şehirden alınmış bir bina görüntüsü konunca seyircinin gözünde tek ve tutarlı bir mekânda buluşur. Perdedeki mekân, gerçek dünyada hiçbir yerde yoktur.</p><p><b>Dürüst bir not:</b> Deneyin orijinal filmi kayıptır. Bildiklerimiz büyük ölçüde Kuleshov’un ve öğrencisi Pudovkin’in yıllar sonra yaptığı anlatımlardan gelir ve bu anlatımlarda ayrıntılar (görüntülerin hangileri olduğu, seyircinin kim olduğu) değişir. 1990’lardan bu yana deneyi yeniden üreten araştırmalar karışık sonuçlar verdi: bazıları etkiyi zayıf buldu, bazıları bağlamın yüz ifadesinin algılanışını gerçekten değiştirdiğini gösterdi. Yani “Kuleshov etkisi” kesin bir bilimsel bulgudan çok, güçlü ve büyük ölçüde doğrulanan bir sezgidir. Kuramsal önemi de buradan gelir: sinemanın anlamı nasıl ürettiğine dair bir tez olarak yüzyıl boyunca tartışmanın merkezinde kaldı.</p><p><b>Hitchcock’un açıklaması.</b> François Truffaut’nun Hitchcock’la yaptığı uzun söyleşilerde (kitap olarak 1966) Hitchcock, Kuleshov’u kendi “saf sinema” (<i>pure cinema</i>) anlayışının temeli olarak anar. Ona göre sinemanın özü, parçaların birbirine eklenerek seyircide bir fikir ya da duygu yaratmasıdır. Kendi filmi <i>Rear Window</i>’u (Arka Pencere, 1954) bu fikrin uygulaması olarak görür: James Stewart’ın karakteri pencereden bakar (yüz), bir şey görür (bakış çekimi / <i>point-of-view shot</i>), sonra tepki verir (yine yüz). Filmin büyük kısmı bu üçlü yapı üzerine kuruludur ve biz karakterin ne düşündüğünü diyalogdan değil, bu kurgudan anlarız. Hitchcock başka bir televizyon söyleşisinde aynı fikri kendi yüzüyle anlatır: gülümseyen bir adam, ardından bebeğiyle bir anne gösterilirse sevimli bir yaşlıdır; aynı gülümsemeden sonra mayolu bir genç kadın gösterilirse bambaşka biri. Yüz değişmedi, yalnızca komşu çekim değişti.</p><p>Burada önemli bir ayrım var: Hitchcock Kuleshov’un buluşunu <b>anlatı ve gerilim</b> için kullanır; seyircinin karakterle özdeşleşmesini sağlayan görünmez bir araç olarak. Sovyet kuşağı ise aynı ilkeyi seyirciyi <b>düşündürmek ve siyasal olarak harekete geçirmek</b> için kullanmak istiyordu. Aynı teknik, iki farklı amaç.</p>"
+    },
+    {
+      "baslik": "Örnek: Mat (Ana, Pudovkin, 1926)",
+      "html": "<p>Haftanın filmlerinden <i>Mat</i>’ta, hapisteki oğul serbest bırakılacağını haber veren gizli bir not alır. Pudovkin bu sevinci oyuncunun yüzüyle oynatmaya çalışmaz. Bunun yerine oğlun yüzünün kısa çekimlerini çözülen buzlarla coşan bir dere, suyun üzerinde parlayan güneş, kuşlar ve gülen bir çocuk görüntüleriyle birlikte kurgular. Bu görüntülerin hiçbiri hapishanede değildir; anlatı içinde “gerçekte” orada yoktur. Ama yan yana geldiklerinde seyirci, yüzdeki ölçülü ifadeyi taşkın bir bahar sevincine dönüştürür. İzlerken kendinize sorun: duyguyu oyuncu mu taşıyor, yoksa kurgu mu? Kuleshov’un cevabı açık.</p>"
+    },
+    {
+      "baslik": "Bağlantı",
+      "html": "<p>Kuleshov’un “anlam ilişkiden doğar” tezi yarın Pudovkin’in bağlantı (<i>linkage</i>) anlayışına, gelecek hafta Eisenstein’ın çarpışma montajına ve Hafta 10’da Bazin’in montaja yönelttiği “gerçekliği parçalıyor” itirazına doğrudan zemin hazırlıyor.</p>"
+    }
+  ],
+  "sorular": [
+    "Kuleshov deneyi, oyuncunun sinemadaki rolü hakkında ne iddia eder? Bu iddia oyunculuğu tamamen önemsiz mi kılar, yoksa yalnızca yerini mi değiştirir?",
+    "Orijinal film kayıpsa ve yeniden üretimler karışık sonuç veriyorsa, Kuleshov etkisi kuramsal bir ilke olarak neden hâlâ değerlidir?",
+    "Hitchcock ile Sovyet sinemacıları aynı ilkeyi hangi farklı amaçlarla kullanır? Bu fark, seyircinin konumunu nasıl değiştirir?"
+  ],
+  "soru_baslik": "Bugünün 3 sorusu",
+  "gozlem": "Bugün izlediğin bir dizi, haber ya da sosyal medya videosunda bir “tepki çekimi” (<i>reaction shot</i>) yakala: birinin yüzü, ardından baktığı şey (ya da tersi). Sonra kendine sor: Yüzü tek başına görseydim aynı duyguyu okur muydum? Özellikle yarışma programları ve realite şovlarda, kurgucunun bir yüzü başka bir anın arkasına koyarak duygu “ürettiği” sahnelere dikkat et.",
+  "terimler": [
+    {
+      "tr": "Kuleshov etkisi",
+      "en": "Kuleshov effect",
+      "tanim": "Bir çekimin, özellikle bir yüzün, anlamının yanına konan çekime göre değişmesi."
+    },
+    {
+      "tr": "Yaratıcı coğrafya",
+      "en": "creative geography",
+      "tanim": "Farklı yerlerde çekilmiş görüntülerin kurguyla tek ve tutarlı bir mekân gibi algılatılması."
+    },
+    {
+      "tr": "Yakın çekim",
+      "en": "close-up",
+      "tanim": "Bir yüzü ya da nesneyi kadrayı dolduracak kadar yakından gösteren çekim."
+    },
+    {
+      "tr": "Bakış çekimi",
+      "en": "point-of-view (POV) shot",
+      "tanim": "Bir karakterin gördüğünü onun bakış açısından gösteren çekim."
+    },
+    {
+      "tr": "Tepki çekimi",
+      "en": "reaction shot",
+      "tanim": "Bir karakterin olaya ya da gördüğü şeye verdiği tepkiyi gösteren çekim."
+    },
+    {
+      "tr": "Saf sinema",
+      "en": "pure cinema",
+      "tanim": "Hitchcock’un, anlamın diyalogdan değil görüntülerin kurgusundan doğduğu sinema için kullandığı ifade."
+    }
+  ],
+  "filmler": [
+    {
+      "ad": "Mat",
+      "yil": 1926,
+      "yonetmen": "Vsevolod Pudovkin"
+    },
+    {
+      "ad": "Rear Window",
+      "yil": 1954,
+      "yonetmen": "Alfred Hitchcock"
+    }
+  ],
+  "yarin": "Yarın Pudovkin’in “On Editing” metniyle, montajı tuğla tuğla örülen bir yapı gibi gören bağlantı (<i>linkage</i>) anlayışını ve ilişkisel kurgu (<i>relational editing</i>) yöntemlerini inceleyeceğiz."
+}

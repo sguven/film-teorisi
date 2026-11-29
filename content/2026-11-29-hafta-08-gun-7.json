@@ -1,0 +1,173 @@
+{
+ "hafta": 8,
+ "gun": 7,
+ "tarih": "2026-11-29",
+ "tur": "sinav",
+ "baslik": "Sınav günü — Sovyet Montaj I: Kuleshov, Pudovkin, Vertov",
+ "tek_cumle": "Bu hafta üç Sovyet sinemacının aynı soruya — anlam çekimin içinde mi, çekimler arasında mı doğar? — verdiği üç farklı cevabı öğrendin; bugün bu cevapları birbirinden ayırt edip edemediğini sınıyoruz.",
+ "bolumler": [
+  {
+   "baslik": "Kısa tekrar",
+   "html": "<p><b>Kuleshov</b> kurgunun (<i>montage</i>) sinemanın asıl malzemesi olduğunu savundu: tek başına bir çekim nötrdür, anlamını yanına konan çekimden alır. Kuleshov etkisi (<i>Kuleshov effect</i>) ve yaratıcı coğrafya (<i>creative geography</i>) bu fikrin iki deneysel kanıtıdır. <b>Pudovkin</b> bu fikri bir zanaat sistemine çevirdi: çekimler tuğla gibi üst üste dizilir, kurgu izleyicinin dikkatini adım adım yönlendiren bir bağlantıdır (<i>linkage</i>). <b>Vertov</b> ise kurmaca sinemayı toptan reddetti; kameranın insan gözünden üstün bir göz olduğunu, sinemacının görevinin hayatı habersiz yakalamak ve bu parçaları aralıklar (<i>intervals</i>) üzerinden örgütlemek olduğunu ilan etti. Haftanın filmleri bu iki kutbu gösteriyor: <i>Mat</i> (Pudovkin, 1926) bağlantı kurgusuyla duygusal bir anlatı kurar; <i>Man with a Movie Camera</i> (Vertov, 1929) ise anlatıyı, oyuncuyu ve ara yazıyı bırakıp sinemanın kendisini konu edinir.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "soru": "Kuleshov deneyinin temel iddiası aşağıdakilerden hangisidir?",
+   "secenekler": [
+    "İyi bir oyuncu tek bir yüz ifadesiyle her duyguyu aktarabilir.",
+    "Bir çekimin anlamı büyük ölçüde onunla yan yana getirilen çekimden doğar.",
+    "İzleyici, kurguyu fark ettiği anda filme olan inancını kaybeder.",
+    "Uzun ve kesintisiz çekim, gerçekliği kurgudan daha iyi aktarır."
+   ],
+   "dogru": 1,
+   "aciklama": "Kuleshov’a göre çekim kendi başına nötrdür; anlamı yan yana gelişten doğar."
+  },
+  {
+   "soru": "“Yaratıcı coğrafya” (<i>creative geography</i>) ne demektir?",
+   "secenekler": [
+    "Filmin gerçek mekânlarda, stüdyo dışında çekilmesi.",
+    "Haritalar ve ara yazılarla izleyiciye mekânın tanıtılması.",
+    "Farklı yerlerde çekilmiş çekimlerin kurguyla tek ve kesintisiz bir mekân gibi algılanması.",
+    "Kameranın bir mekânı yukarıdan, kuşbakışı göstermesi."
+   ],
+   "dogru": 2,
+   "aciklama": "Farklı yerlerde çekilmiş parçalar kurguyla tek ve sürekli bir mekân yanılsaması yaratır."
+  },
+  {
+   "soru": "Hitchcock, Truffaut’ya anlattığı örnekte, gülümseyen yaşlı bir adamın çekiminden sonra bikinili bir genç kadın gösterilirse adamın nasıl algılanacağını söyler?",
+   "secenekler": [
+    "Şefkatli bir dede gibi.",
+    "Ahlaksız, şehvetli bir yaşlı adam gibi.",
+    "Hiçbir duygu taşımayan nötr bir yüz gibi.",
+    "Korkmuş biri gibi."
+   ],
+   "dogru": 1,
+   "aciklama": "Hitchcock aynı gülümsemenin, bebekli bir kadından sonra şefkatli, bikinili bir kızdan sonra ahlaksız okunduğunu söyler."
+  },
+  {
+   "soru": "Pudovkin’in kurgu anlayışını en iyi özetleyen benzetme hangisidir?",
+   "secenekler": [
+    "Çekimler birbirine çarpan kıvılcımlardır.",
+    "Çekimler, bir yapıyı oluşturmak için sırayla dizilen tuğlalardır.",
+    "Çekimler, kendi başına bütün bir dünya olan pencerelerdir.",
+    "Çekimler, hiçbir düzene sokulmaması gereken ham belgelerdir."
+   ],
+   "dogru": 1,
+   "aciklama": "Pudovkin’de çekimler tuğla gibi dizilir; çarpışma (A) Eisenstein’ın modelidir — haftaya."
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi Pudovkin’in “ilişkisel kurgu” (<i>relational editing</i>) yöntemleri arasında sayılmaz?",
+   "secenekler": [
+    "Karşıtlık (<i>contrast</i>)",
+    "Paralellik (<i>parallelism</i>)",
+    "Eşzamanlılık (<i>simultaneity</i>)",
+    "Atlama kesmesi (<i>jump cut</i>)"
+   ],
+   "dogru": 3,
+   "aciklama": "Atlama kesmesi Pudovkin’in listesinde yoktur; karşıtlık, paralellik, simgecilik, eşzamanlılık ve leitmotif vardır."
+  },
+  {
+   "soru": "Pudovkin, hapisteki bir adamın sevincini oyuncunun gülen yüzüyle değil; çağlayan bir dere, su üstünde parlayan güneş ve gülen bir çocuk gibi görüntülerle aktarmayı önerir. Bu öneri neyi gösterir?",
+   "secenekler": [
+    "Pudovkin’in oyunculuğu tamamen gereksiz saydığını.",
+    "Duygunun, oyuncunun yüzünden çok çekimlerin bağlantısıyla kurulabileceğini.",
+    "Pudovkin’in belgesel sinemayı kurmacaya tercih ettiğini.",
+    "Çekimlerin birbirine çarpınca yeni bir kavram ürettiğini."
+   ],
+   "dogru": 1,
+   "aciklama": "Duygu oyuncunun yüzünden çok, çağrışım taşıyan görüntülerin bağlanmasıyla kurulur; oyunculuk gereksiz değildir (A yanlış)."
+  },
+  {
+   "soru": "Vertov’un “WE” manifestosu (1922) öncelikle neye karşı çıkar?",
+   "secenekler": [
+    "Sesli sinemaya.",
+    "Belgesel filmlerin devlet tarafından desteklenmesine.",
+    "Oyuncu, senaryo ve dekora dayanan kurmaca film-dramaya.",
+    "Kurgunun sinemada kullanılmasına."
+   ],
+   "dogru": 2,
+   "aciklama": "Vertov, oyuncu-senaryo-dekor üçlüsüne dayanan kurmaca film-dramayı reddeder; kurguyu değil (D), kurmacayı hedef alır."
+  },
+  {
+   "soru": "Vertov’un Kino-Göz (<i>Kino-Glaz</i> / Kino-Eye) kavramı neyi ifade eder?",
+   "secenekler": [
+    "İzleyicinin filme bakarken kendini kahramanla özdeşleştirmesini.",
+    "Kameranın, insan gözünün sınırlarını aşan ve hayatı habersiz yakalayabilen bir algı aracı olmasını.",
+    "Yönetmenin kamerayı oyuncunun bakış açısına yerleştirmesini.",
+    "Film eleştirmeninin bir filmi çekim çekim çözümlemesini."
+   ],
+   "dogru": 1,
+   "aciklama": "Kino-Göz, insan gözünün sınırlarını aşan, hayatı habersiz yakalayan kamera algısıdır."
+  },
+  {
+   "soru": "Vertov’un aralıklar teorisi (<i>teoriya intervalov</i> / theory of intervals) neyi vurgular?",
+   "secenekler": [
+    "Filmin bölümleri arasına konan ara yazıları.",
+    "Gösterim sırasında makaraların değiştirildiği molaları.",
+    "Çekimlerin kendisinden çok, bir çekimden diğerine geçişteki hareket ve ilişkiyi.",
+    "Her çekimin aynı uzunlukta olması gerektiğini."
+   ],
+   "dogru": 2,
+   "aciklama": "Aralıklar, çekimler arasındaki geçişin hareketi ve ilişkisidir; ara yazı (A) değildir."
+  },
+  {
+   "soru": "<i>Man with a Movie Camera</i>’da kurgucu Svilova’nın masada film şeritlerini kestiği, donmuş karelerin sonra hareketlendiği bölümün temel işlevi nedir?",
+   "secenekler": [
+    "Filme romantik bir yan hikâye eklemek.",
+    "Filmin kendi yapım sürecini görünür kılmak; izleyiciye görüntünün üretildiğini hatırlatmak (refleksivite).",
+    "Dönemin teknik hatalarını gizlemek.",
+    "Kuleshov etkisini çürütmek."
+   ],
+   "dogru": 1,
+   "aciklama": "Kurgu masası sahnesi filmin kendi üretimini gösterir; bu refleksivitedir."
+  }
+ ],
+ "soru_baslik": "Kısa cevaplı sorular (müfredat) — her birine 3–5 cümleyle cevap ver",
+ "sorular": [
+  "Kuleshov deneyi ne kanıtladığını iddia eder? (Deneyin kanıt olarak sınırlarına da bir cümle ayır.)",
+  "Pudovkin’in “bağlantı” (<i>linkage</i>) anlayışı nedir?",
+  "Kino-Göz (<i>Kino-Glaz</i> / Kino-Eye) nedir?"
+ ],
+ "ipuclari": [
+  "Anlamın yan yana gelişten doğduğu; deneyin orijinal filminin kayıp olduğu ve aktarımların birbirini tutmadığı unutulmamalı.",
+  "Çekimlerin tuğla gibi zincirlenmesi, izleyicinin dikkatinin yönetilmesi, ilişkisel kurgu türleri.",
+  "İnsan gözünü aşan kamera, habersiz yakalanan hayat, kurmaca karşıtlığı, aralıklarla örgütleme."
+ ],
+ "analiz": "<p><b>Görev:</b> <i>Man with a Movie Camera</i>’nın kendi çekim sürecini göstermesini — refleksiviteyi (<i>reflexivity</i>) — çözümle.</p><p><b>Uzunluk:</b> 600–900 kelime.</p><p><b>Yol haritası:</b></p><ul><li><b>Sahne seç (en az üç):</b> açılıştaki boş sinema salonunun dolması ve orkestranın hazırlanması; kameramanın tehlikeli açılardan çekim yaptığı anlar; Svilova’nın kurgu masası ve donmuş karelerin canlanması; finalde kameranın tripodla kendi kendine yürüdüğü hileli çekim (<i>stop-motion</i>).</li><li><b>Her sahne için sor:</b> Burada izleyiciye ne gösteriliyor ve ne <i>hatırlatılıyor</i>? Görüntünün bir emek ve makine ürünü olduğu nasıl açığa çıkıyor?</li><li><b>Manifestolara bağla:</b> Vertov’un kurmaca illüzyona karşı çıkışı, sinemacıyı fabrika işçisi gibi bir üretici olarak görmesi ve Kino-Göz fikri bu tercihleri nasıl açıklar?</li><li><b>Gerilimi tartış:</b> “Hayatı habersiz yakalama” iddiası ile filmde açıkça kurgulanmış, hatta düzenlenmiş görünen anlar arasında bir çelişki var mı? Refleksivite bu çelişkiyi gizliyor mu, yoksa dürüstçe ortaya mı koyuyor?</li><li><b>Karşılaştır (bir paragraf):</b> <i>Mat</i>’ın izleyiciyi hikâyenin içine çeken bağlantı kurgusuyla Vertov’un izleyiciyi sürekli “film izlediğinin” farkında tutan kurgusu arasındaki farkı belirt.</li></ul><p>Değerlendirme ölçütlerim: kavramları doğru kullanman, iddianı somut sahnelerle desteklemen ve özetlemek yerine çözümlemen.</p><p><b>Cevaplarını bu projede yaz, değerlendireyim.</b></p>",
+ "terimler": [
+  {
+   "tr": "Kuleshov etkisi",
+   "en": "Kuleshov effect",
+   "tanim": "Aynı çekimin, yanına konan çekime göre farklı anlam ve duygu kazanması."
+  },
+  {
+   "tr": "Yaratıcı coğrafya",
+   "en": "creative geography",
+   "tanim": "Farklı yerlerde çekilmiş çekimlerin kurguyla tek bir mekân gibi algılatılması."
+  },
+  {
+   "tr": "Bağlantı / ilişkisel kurgu",
+   "en": "linkage / relational editing",
+   "tanim": "Pudovkin’in, çekimleri izleyicinin dikkatini ve duygusunu adım adım yönlendirecek biçimde zincirleme anlayışı."
+  },
+  {
+   "tr": "Kino-Göz",
+   "en": "Kino-Eye",
+   "orijinal": "Kino-Glaz",
+   "tanim": "Vertov’a göre insan gözünden üstün, hayatı habersiz yakalayıp yeniden örgütleyen kamera-göz."
+  },
+  {
+   "tr": "Aralıklar",
+   "en": "intervals",
+   "orijinal": "intervaly",
+   "tanim": "Vertov’da anlamın ve ritmin taşındığı yer olan çekimler arası geçiş."
+  },
+  {
+   "tr": "Refleksivite",
+   "en": "reflexivity",
+   "tanim": "Bir filmin kendi yapımını, aygıtını ya da izlenme sürecini görünür kılması."
+  }
+ ],
+ "yarin": "Hafta 9 başlıyor — Sovyet montajın ikinci yüzü: Eisenstein’ın “The Cinematographic Principle and the Ideogram” yazısıyla çekimlerin bağlanmadığı, çarpıştığı kurgu."
+}

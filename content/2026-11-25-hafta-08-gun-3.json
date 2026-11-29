@@ -1,0 +1,69 @@
+{
+  "hafta": 8,
+  "gun": 3,
+  "tarih": "2026-11-25",
+  "tur": "ders",
+  "baslik": "Pudovkin — “On Editing” ve bağlantı olarak montaj",
+  "tek_cumle": "Pudovkin’e göre film çekilmez, <b>kurulur</b>: tek tek çekimler tuğladır, sinema sanatı onları bir anlam ve duygu zinciri hâlinde birbirine bağlayan montajda (<i>montage</i> / editing) doğar.",
+  "bolumler": [
+    {
+      "baslik": "Anlatım",
+      "html": "<p>Pazartesi Sovyet montaj kuramının genel çerçevesini, dün de Kuleshov etkisini (<i>Kuleshov effect</i>) gördük: aynı yüz, ardından gelen görüntüye göre açlık, keder ya da şefkat okunuyordu. Kuleshov’un öğrencisi Vsevolod Pudovkin bu laboratuvar bulgusunu bir zanaat kuramına dönüştürür. 1926’da yazdığı <i>Film Technique</i> kitabındaki “On Editing” bölümü, bir yönetmenin elindeki asıl malzemenin ne olduğunu sorar ve cevabı nettir: oyuncu, dekor ya da hikâye değil, <b>çekim parçaları</b> (<i>shots / pieces</i>).</p><p>Pudovkin’in temel iddiası şudur: kameranın önündeki gerçek olay, sinemanın ham maddesidir ama henüz sinema değildir. Bir tiyatro sahnesini sabit bir kamerayla baştan sona kaydetmek “filme alınmış tiyatro”dur. Sinema ancak yönetmen olayı parçalara ayırıp, her parçayı en anlamlı açıdan ve ölçekte çekip, sonra bu parçaları belirli bir sırayla ve ritimle birleştirdiğinde başlar. Bu yüzden filmin kendine özgü malzemesine <i>plastik malzeme</i> (<i>plastic material</i>) der: perdede gördüğümüz, gerçeğin kendisi değil, yönetmenin seçip biçimlendirdiği görüntülerdir. Buradan yapıcı montaj (<i>constructive editing</i>) fikri çıkar: sahne, çekimlerden tıpkı bir binanın tuğlalardan örülmesi gibi inşa edilir.</p><p>Bu inşanın arkasında bir seyirci psikolojisi var. Pudovkin, montajın gerçek bir gözlemcinin dikkatini taklit ettiğini söyler. Bir sokak kavgasını izleyen kişi önce kalabalığa, sonra yumruğa, sonra yerdeki birine bakar; dikkati sürekli yer ve ölçek değiştirir. Kurgu, bu dikkat kaymasını <b>düzenler</b>: yönetmen, seyircinin neye, ne zaman ve ne kadar yakından bakacağına karar veren “ideal gözlemci”dir. Böylece kesme, seyirciyi rahatsız eden bir kopukluk değil, onun bakışını yönlendiren görünmez bir rehber olur. Bu, ileride göreceğimiz Hollywood’un süreklilik kurgusuna (<i>continuity editing</i>) şaşırtıcı ölçüde yakın bir fikirdir.</p><p>Pudovkin’in en çok bilinen katkısı, çekimlerin birbirine nasıl bağlanabileceğine dair bir tür sınıflandırmadır; buna ilişkisel montaj (<i>relational editing</i>) denir. Beş yol sayar: <b>karşıtlık</b> (<i>contrast</i>) — açlıktan kıvranan birinin ardından tıka basa yiyen bir zengin; <b>paralellik</b> (<i>parallelism</i>) — birbirinden uzak iki olayın düşünsel bağla yan yana kurulması; <b>simge/benzetme</b> (<i>symbolism</i>) — soyut bir fikri, olayın içine yerleştirilen bir imgeyle anlatmak; <b>eşzamanlılık</b> (<i>simultaneity</i>) — aynı anda olan iki olayın birbirine kesilerek gerilim yaratması (son anda kurtarma sahneleri gibi); ve <b>yineleme/leitmotif</b> (<i>leitmotif</i>) — bir temanın tekrar eden bir görüntüyle vurgulanması. Bu liste, montajı yalnızca zaman ve mekânı birleştiren bir teknik olmaktan çıkarıp bir <b>düşünme ve duygu üretme aracı</b> hâline getirir.</p><p>Peki Pudovkin kime karşı çıkıyor? İlk hedef, sinemayı sahnelenmiş oyunun kaydı sayan anlayıştır: “önemli olan oyuncunun performansı, kamera sadece tanıktır.” Pudovkin’e göre bir oyuncunun yüzündeki anlam bile büyük ölçüde kesmenin ürünüdür; Kuleshov deneyi bunu göstermişti. İkinci ve daha incelikli karşıtlık, kendi kuşağının içindedir. Pudovkin montajı <b>bağlantı</b> (<i>linkage</i>) olarak düşünür: çekimler zincirin halkaları gibi birbirini tamamlar, birikerek ilerler. Eisenstein ise birkaç yıl içinde buna sert biçimde itiraz edecek, montajın özünü <b>çarpışma</b> (<i>collision</i>) olarak tanımlayacaktır: iki çekim birbirini tamamlamaz, çatışır ve bu çatışmadan üçüncü, yeni bir kavram doğar. Yani Pudovkin’de anlam toplanarak, Eisenstein’da ise kıvılcım gibi patlayarak oluşur. Bu farkı aklınızda tutun; Sovyet montajının en önemli tartışmasıdır.</p><p>Neden önemli? Çünkü Pudovkin, kurguyu “kesip yapıştırma” teknisyenliğinden çıkarıp sinemanın <b>kendine özgü dili</b> olarak tanımlayan ilk sistemli yazarlardan biridir. Bugün bir dizide iki karakterin yüzleri arasında gidip gelen kesmelerin bize bir ilişki anlatması, ya da paralel kurgunun gerilim yaratması, onun tarif ettiği mantıkla işler. Aynı zamanda bu yaklaşımın bir bedeli vardır: seyircinin dikkatini bu kadar sıkı yönlendiren bir sinema, seyirciye yorum için ne kadar yer bırakır? Bu soru, birkaç hafta sonra Bazin’in montaja itirazında yeniden karşımıza çıkacak.</p>"
+    },
+    {
+      "baslik": "Örnek: Mat (Ana, 1926)",
+      "html": "<p>Haftanın filmlerinden <i>Mat</i>, Pudovkin’in kuramını uygulamada gösterir. Hapisteki genç Pavel’e, yakında kurtarılacağını bildiren bir not ulaştırılır. Pudovkin bu sevinci oyuncunun yüzüne yüklemek yerine, kesmelerle <b>inşa eder</b>: Pavel’in yüzü ve elleri, araya giren baharla taşan sular, ışıltılı bir ırmak, güneşte oynayan görüntüler. Kitabında da böyle bir sevinci oyunculukla değil, bu tür imgelerin bağlanmasıyla anlatmayı önerir. Burada simge/benzetme yoluyla montaj çalışır: hücrede “doğa” yoktur, ama zincirdeki halkalar bir iç durumu dışa vurur. Filmin sonlarına doğru yürüyüş sahnesi ile buzların çözülüp kırıldığı nehir görüntülerinin dönüşümlü kurgusu ise paralellik ve simgenin birleşimidir: kalabalığın yükselişi ile buzun kırılması birbirine bağlanır. Filmi izlerken kesmelerin size <b>ne hissettirmek istediğini</b> ve bunu hangi çekim sırasıyla yaptığını not edin.</p>"
+    },
+    {
+      "baslik": "Bağlantı",
+      "html": "<p>Pudovkin’in “bağlantı” anlayışı dünkü Kuleshov etkisinin sistemli hâlidir ve gelecek hafta göreceğimiz Eisenstein’ın “çarpışma” montajıyla doğrudan bir tartışma oluşturur.</p>"
+    }
+  ],
+  "sorular": [
+    "Pudovkin neden filme alınmış bir tiyatro sahnesinin henüz “sinema” olmadığını savunur? “Plastik malzeme” kavramını kullanarak açıklayın.",
+    "İlişkisel montajın beş türünden ikisini seçin ve her biri için daha önce izlediğiniz bir filmden (Pudovkin dışında) bir örnek verin.",
+    "Pudovkin’in “bağlantı” anlayışı ile Eisenstein’ın “çarpışma” anlayışı arasındaki farkı, bir çekim çifti üzerinden tek paragrafta anlatın."
+  ],
+  "soru_baslik": "Bugünün 3 sorusu",
+  "gozlem": "Bugün izlediğiniz bir dizi ya da haber bülteninden 30 saniyelik bir bölüm seçin. Kaç kesme olduğunu sayın ve her kesmede dikkatinizin nereye yönlendirildiğini tek kelimeyle not edin (yüz, el, nesne, mekân…). Sonra kendinize sorun: bu kesmeler bir “gözlemcinin doğal bakışını” mı taklit ediyordu, yoksa bir karşıtlık ya da simge mi kuruyordu?",
+  "terimler": [
+    {
+      "tr": "Yapıcı montaj",
+      "en": "constructive editing",
+      "tanim": "Bir sahneyi, tuğla gibi seçilmiş çekim parçalarından adım adım inşa etme."
+    },
+    {
+      "tr": "Plastik malzeme",
+      "en": "plastic material",
+      "tanim": "Gerçeğin kendisi değil, yönetmenin seçip biçimlendirdiği ve perdede gördüğümüz görüntü malzemesi."
+    },
+    {
+      "tr": "İlişkisel montaj",
+      "en": "relational editing",
+      "tanim": "Çekimleri karşıtlık, paralellik, simge, eşzamanlılık ve yineleme yollarıyla birbirine bağlama."
+    },
+    {
+      "tr": "Bağlantı",
+      "en": "linkage",
+      "tanim": "Pudovkin’de çekimlerin zincir halkaları gibi birbirini tamamlayarak anlam biriktirmesi."
+    },
+    {
+      "tr": "Çarpışma",
+      "en": "collision",
+      "tanim": "Eisenstein’da iki çekimin çatışmasından yeni bir kavramın doğması."
+    },
+    {
+      "tr": "Eşzamanlılık",
+      "en": "simultaneity",
+      "tanim": "Aynı anda gerçekleşen iki olayın dönüşümlü kesilerek gerilim yaratması."
+    }
+  ],
+  "filmler": [
+    {
+      "ad": "Mat",
+      "yil": 1926,
+      "yonetmen": "Vsevolod Pudovkin"
+    }
+  ],
+  "yarin": "Yarın Dziga Vertov’un “WE: Variant of a Manifesto” ve “Kinoks: A Revolution” metinlerine geçiyoruz: oyunculuğu ve kurmacayı reddeden, kamerayı insan gözünden üstün bir “Kino-Göz” (<i>kino-glaz</i> / Kino-Eye) olarak gören radikal bir sinema anlayışı."
+}

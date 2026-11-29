@@ -1,0 +1,77 @@
+{
+  "hafta": 8,
+  "gun": 1,
+  "tarih": "2026-11-23",
+  "tur": "ders",
+  "baslik": "Sovyet montaj kuramı — genel çerçeve",
+  "tek_cumle": "1920’lerin Sovyet sinemacılarına göre filmin anlamı tek tek çekimlerde değil, çekimlerin yan yana getirilmesinde, yani montajda (<i>montage</i> / монтаж) doğar; sinema kaydetme değil, kurma sanatıdır.",
+  "bolumler": [
+    {
+      "baslik": "Anlatım",
+      "html": "<p>Geçen hafta Balázs’la yüzün, Epstein’la fotojeninin, Gunning’le atraksiyonun peşindeydik. Bu üç fikrin ortak noktası, sinemanın gücünü tek bir görüntünün içinde aramalarıydı: bir yüzün mikro-hareketi, bir nesnenin perdede kazandığı tuhaf canlılık, seyirciye doğrudan yöneltilen bir gösteri. Bu hafta ağırlık merkezi kayıyor. Sovyet montaj okulu şunu söylüyor: tek çekim ham maddedir, tuğladır; bina ise çekimlerin birbirine nasıl bağlandığıyla kurulur.</p><p>Stam’in bu bölümde çizdiği tablo, kuramı tarihsel bağlamından ayırmadan anlatır. 1917 Devrimi’nden sonraki yıllarda Sovyet sinemacıları üç koşulun kesiştiği bir noktadaydı. Birincisi siyasiydi: yeni devlet sinemayı geniş, büyük ölçüde okuma yazma bilmeyen bir kitleye ulaşmanın en etkili aracı olarak görüyordu; sinema bir eğlence değil, bir eğitim ve dönüşüm aracı olmalıydı. İkincisi maddiydi: iç savaş ve abluka yıllarında ham film stoku çok kıttı. Lev Kuleshov ve atölyesi yeni film çekemedikleri için eldeki eski filmleri, yabancı filmleri (özellikle D. W. Griffith’in filmlerini) söküp yeniden kurguluyor, çekimlerin sırası değişince anlamın nasıl değiştiğini deneyerek öğreniyordu. Üçüncüsü entelektüeldi: aynı yıllarda Rus biçimcileri (<i>Russian Formalism</i>), Viktor Şklovski ve Boris Eyhenbaum gibi isimler, sanatı “ne anlattığı” ile değil “nasıl kurulduğu” ile incelemeyi öneriyordu. Şklovski’nin yabancılaştırma (<i>ostranenie</i> / остранение / defamiliarization) kavramı, sanatın alışkanlıkla körleşmiş algımızı yeniden canlandırmak için tanıdık olanı tuhaflaştırdığı fikrine dayanıyordu. Montaj kuramcıları bu biçimci duyarlılığı devrimci bir amaçla birleştirdi.</p><p>Temel iddia şu: sinemayı sinema yapan şey kameranın gerçeği kaydetmesi değil, kurgunun bu kayıtları bir araya getirerek yeni bir anlam üretmesidir. İki çekim yan yana geldiğinde seyirci onları zihninde birleştirir ve ikisinde de tek başına bulunmayan bir üçüncü anlam ortaya çıkar. Yarın ayrıntısıyla göreceğimiz Kuleshov etkisi (<i>Kuleshov effect</i>) bu iddianın en ünlü “kanıtı” olarak anlatılır: aynı ifadesiz yüz, farklı görüntülerle yan yana getirildiğinde seyirci o yüzde farklı duygular görür.</p><p>Ama “montaj okulu” tek sesli değildir; Stam’in vurguladığı da budur. Kabaca üç çizgi vardır:</p><ul><li><b>Pudovkin:</b> Montajı bir bağlantı (<i>linkage</i>) olarak düşünür. Çekimler tuğlalar gibi art arda dizilir ve seyirciyi adım adım, akıcı bir şekilde bir anlama ve duyguya götürür. Bu, Hollywood’un görünmez kurgusuna oldukça yakın, anlatıya hizmet eden bir modeldir.</li><li><b>Eisenstein:</b> Pudovkin’e açıkça karşı çıkar. Ona göre montaj bağlantı değil çarpışmadır (<i>collision</i>): iki çekim birbiriyle çatıştığında ortaya bir sentez, bir kavram çıkar. Gelecek hafta tamamen ona ayrılıyor.</li><li><b>Vertov:</b> İkisinden de farklı bir yerde durur. Kurmaca filmi, oyuncuyu, senaryoyu “burjuva tiyatrosunun kalıntısı” sayar; kameranın gözün göremediğini görebildiğini savunduğu Kino-Göz (<i>Kino-Glaz</i> / Кино-глаз / Kino-Eye) fikriyle gerçekliği yakalayıp onu montajla yeniden düzenlemeyi önerir.</li></ul><p>Bu kuram neye karşı çıkıyordu? İki şeye. Birincisi, sinemayı “fotoğraflanmış tiyatro” olarak gören anlayışa: kamera sahnenin önüne konup oyunculuğu kaydediyorsa, sinemanın kendine özgü bir dili yoktur. Montajcılar, sinemanın özgüllüğünü (geçen haftalarda Münsterberg ve Arnheim’da da gördüğümüz <i>medium specificity</i> tartışması) kurguda buldu. İkincisi, seyirciyi edilgen bir tüketici olarak gören ticari eğlence sinemasına. Montajcılara göre seyirci, çekimler arasındaki boşluğu kendi zihniyle dolduran etkin bir katılımcıdır ve bu katılım onu düşünmeye, hatta siyasal olarak harekete geçmeye yöneltebilir.</p><p>Neden önemli? Çünkü film teorisinin en köklü kutuplaşmalarından birinin bir ucunu bu okul oluşturur. Bir uçta “sinemanın özü kurgudur, anlam kurulur” diyenler; öbür uçta, birkaç hafta sonra okuyacağımız Bazin gibi, “sinemanın özü gerçekliği bütünlüğü içinde kaydetmektir, kurgu bu bütünlüğü bozmamalıdır” diyenler. Biçimcilik (<i>formalism</i>) ile gerçekçilik (<i>realism</i>) arasındaki bu tartışma, dijital çağda bile sürüyor. Ayrıca montaj kuramı, bugün bir reklamın, bir müzik videosunun, bir TikTok kurgusunun nasıl anlam ürettiğini düşünmek için hâlâ en işe yarar araçlardan biri.</p><p>Bir eleştiri notunu da baştan koyalım: Kuleshov deneyinin orijinal filmi kayıptır ve sonuçlarının ne kadar abartıldığı tartışmalıdır. Bunu yarın ele alacağız; şimdilik şunu bilmek yeter: montaj okulunun iddiası kısmen bir deneye, kısmen de güçlü bir sanatsal ve siyasal programa dayanır.</p>"
+    },
+    {
+      "baslik": "Örnek",
+      "html": "<p>Haftanın iki filmi, montajın iki farklı mantığını yan yana görmek için çok iyi. Pudovkin’in <i>Mat</i>’ının (1926) son bölümünde işçilerin yürüyüşü, nehirde çözülüp akan buz kütleleriyle birlikte kurgulanır. Buzlar aslında hikâyenin içinde bir “olay” değildir; ama yürüyüşle yan yana geldiğinde seyirci onları bir duygunun ve bir fikrin görüntüsü olarak okur: kitlenin harekete geçmesi, uzun bir kışın sonu, durdurulamaz bir akış. Burada montaj anlatıyı akıcı biçimde destekler, duyguyu yükseltir; Pudovkin’in “bağlantı” anlayışının tipik örneğidir.</p><p>Vertov’un <i>Chelovek s kino-apparatom</i>’unda (<i>Man with a Movie Camera</i>, 1929) ise montaj bir hikâyeye hizmet etmez; bir şehrin bir gününü ritimlerle, benzerliklerle ve karşıtlıklarla kurar. Film bize yalnızca görüntüleri değil, o görüntülerin üretimini de gösterir: kameraman çekim yaparken görülür, kurgu masasında film şeritlerini kesip birleştiren kurgucu (Yelizaveta Svilova) da filmin içindedir. Bir an donmuş bir kare olarak gördüğümüz görüntünün, ardından bir film şeridindeki kare olduğunu öğreniriz. Filmi izlerken kendinize şunu sorun: Bu iki çekimi yan yana koyan karar bana ne düşündürüyor?</p>"
+    },
+    {
+      "baslik": "Bağlantı",
+      "html": "<p>Bu montaj merkezli bakış, Hafta 10–11’de okuyacağımız Bazin’in uzun çekim ve derin odak (<i>deep focus</i>) savunusunun doğrudan karşısında duruyor; Hafta 1’de Citizen Kane üzerinden konuştuğumuz biçim tercihleri de bu tartışmanın içine düşüyor.</p>"
+    }
+  ],
+  "sorular": [
+    "Sovyet montaj kuramının doğuşunda siyasal, maddi ve entelektüel koşullar nasıl bir araya geldi? Her birine bir örnek ver.",
+    "Pudovkin’in “bağlantı” anlayışı ile Eisenstein’ın “çarpışma” anlayışı arasındaki temel fark nedir? Hangisi Hollywood kurgusuna daha yakındır, neden?",
+    "Montajcılar seyirciyi neden “etkin” bir katılımcı olarak görür? Bu fikir, Gunning’in atraksiyon sinemasındaki seyirci anlayışıyla nasıl karşılaştırılabilir?"
+  ],
+  "soru_baslik": "Bugünün 3 sorusu",
+  "gozlem": "Bugün izlediğin herhangi bir reklamda, fragmanda ya da kısa videoda art arda gelen iki çekim seç. Bu iki çekimden biri tek başına gösterilseydi ne anlatırdı? Yan yana geldiklerinde ortaya hangi “üçüncü anlam” çıkıyor? Bir cümleyle not al: “A + B = …”",
+  "terimler": [
+    {
+      "tr": "Montaj",
+      "en": "montage",
+      "orijinal": "монтаж (Rus.)",
+      "tanim": "Çekimlerin seçilip sıralanarak, tek tek hiçbirinde bulunmayan bir anlam üretecek şekilde birleştirilmesi."
+    },
+    {
+      "tr": "Kuleshov etkisi",
+      "en": "Kuleshov effect",
+      "tanim": "Aynı çekimin, yanına konan farklı çekimlere göre seyirci tarafından farklı anlamlandırılması."
+    },
+    {
+      "tr": "Bağlantı",
+      "en": "linkage",
+      "tanim": "Pudovkin’in, çekimleri tuğla gibi akıcı biçimde art arda dizerek anlam kuran montaj anlayışı."
+    },
+    {
+      "tr": "Çarpışma",
+      "en": "collision",
+      "tanim": "Eisenstein’ın, çatışan iki çekimden yeni bir kavramın doğduğu montaj anlayışı."
+    },
+    {
+      "tr": "Kino-Göz",
+      "en": "Kino-Eye",
+      "orijinal": "Kino-Glaz (Кино-глаз)",
+      "tanim": "Vertov’un, insan gözünden üstün olarak gördüğü kameranın gerçekliği yakalayıp montajla yeniden düzenlemesi fikri."
+    },
+    {
+      "tr": "Yabancılaştırma",
+      "en": "defamiliarization",
+      "orijinal": "ostranenie (остранение)",
+      "tanim": "Rus biçimcilerinin, sanatın tanıdık olanı tuhaflaştırarak algıyı yenilediği fikri."
+    }
+  ],
+  "filmler": [
+    {
+      "ad": "Mat",
+      "yil": 1926,
+      "yonetmen": "Vsevolod Pudovkin"
+    },
+    {
+      "ad": "Chelovek s kino-apparatom",
+      "yil": 1929,
+      "yonetmen": "Dziga Vertov"
+    }
+  ],
+  "yarin": "Yarın Kuleshov etkisini yakından inceleyeceğiz: deney gerçekte ne gösterdi, Hitchcock onu nasıl anlattı ve iddiası ne kadar sağlam?"
+}

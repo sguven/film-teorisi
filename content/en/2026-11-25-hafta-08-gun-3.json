@@ -1,0 +1,69 @@
+{
+  "hafta": 8,
+  "gun": 3,
+  "tarih": "2026-11-25",
+  "tur": "ders",
+  "baslik": "Pudovkin: “On Editing” and montage as linkage",
+  "tek_cumle": "For Pudovkin a film is not shot but <b>built</b>: individual shots are bricks, and the art of cinema is born in editing (<i>montage</i>), which links them together into a chain of meaning and feeling.",
+  "bolumler": [
+    {
+      "baslik": "Lecture",
+      "html": "<p>On Monday we looked at the general framework of Soviet montage theory, and yesterday at the <i>Kuleshov effect</i>: the same face was read as hunger, grief, or tenderness depending on the image that followed it. Kuleshov’s student Vsevolod Pudovkin turns this laboratory finding into a theory of craft. The “On Editing” chapter of his 1926 book <i>Film Technique</i> asks what a director’s real material is, and the answer is clear: not the actor, the set, or the story, but <b>pieces of film</b> (<i>shots / pieces</i>).</p><p>Pudovkin’s core claim is this: the real event in front of the camera is cinema’s raw material, but it is not yet cinema. Recording a stage scene from beginning to end with a fixed camera gives you “filmed theater.” Cinema begins only when the director breaks the event into pieces, shoots each piece from the most meaningful angle and at the most meaningful scale, and then joins those pieces in a particular order and rhythm. That is why he calls film’s own material <i>plastic material</i>: what we see on the screen is not reality itself but images the director has selected and shaped. From this comes the idea of <i>constructive editing</i>: a scene is built out of shots just as a building is laid brick by brick.</p><p>Behind this construction lies a psychology of the spectator. Pudovkin says that editing imitates the attention of a real observer. Someone watching a street fight looks first at the crowd, then at a fist, then at someone on the ground; their attention keeps shifting in place and scale. Editing <b>organizes</b> this shifting attention: the director is the “ideal observer” who decides what the viewer will look at, when, and how closely. The cut thus becomes not a disruption that jars the viewer but an invisible guide that directs their gaze. This idea is surprisingly close to Hollywood’s <i>continuity editing</i>, which we will look at later.</p><p>Pudovkin’s best-known contribution is a kind of classification of the ways shots can be linked to one another; this is called <i>relational editing</i>. He lists five methods: <b>contrast</b>, a starving person followed by a rich man gorging himself; <b>parallelism</b>, two distant events set side by side through a link of ideas; <b>symbolism</b>, conveying an abstract idea through an image inserted into the action; <b>simultaneity</b>, two events happening at the same time intercut to build suspense (as in last-minute rescue scenes); and <b>leitmotif</b>, a theme underlined by a recurring image. This list turns editing from a mere technique for joining time and space into a <b>tool for producing thought and feeling</b>.</p><p>So whom is Pudovkin arguing against? His first target is the view that treats cinema as a record of a staged play: “what matters is the actor’s performance; the camera is merely a witness.” For Pudovkin, even the meaning on an actor’s face is largely a product of the cut; the Kuleshov experiment had shown this. The second, subtler opposition lies within his own generation. Pudovkin thinks of montage as <b>linkage</b>: shots complete one another like links in a chain, advancing cumulatively. Within a few years, however, Eisenstein would object sharply to this and define the essence of montage as <b>collision</b>: two shots do not complete each other, they clash, and out of that clash a third, new concept is born. In other words, in Pudovkin meaning forms by addition, while in Eisenstein it bursts out like a spark. Keep this difference in mind; it is the most important debate in Soviet montage.</p><p>Why does it matter? Because Pudovkin was one of the first systematic writers to lift editing out of the technician’s work of “cutting and splicing” and define it as cinema’s <b>own language</b>. Today, when the cuts back and forth between two characters’ faces in a TV series tell us about a relationship, or when parallel editing builds suspense, they work by the logic he described. At the same time, this approach comes at a price: how much room for interpretation does a cinema that directs the viewer’s attention so tightly leave the viewer? This question will return in a few weeks with Bazin’s objection to montage.</p>"
+    },
+    {
+      "baslik": "Example: Mat (Mother, 1926)",
+      "html": "<p>One of the week’s films, <i>Mat</i>, shows Pudovkin’s theory in practice. Young Pavel, in prison, is slipped a note telling him he will soon be freed. Instead of loading this joy onto the actor’s face, Pudovkin <b>builds</b> it through cuts: Pavel’s face and hands, intercut with waters swollen by spring, a sparkling river, images playing in the sunlight. In his book, too, he proposes conveying such joy not through acting but through the linking of images like these. Here montage works through symbolism: there is no “nature” in the cell, yet the links in the chain give outward expression to an inner state. Toward the end of the film, the alternating editing of the march scene with images of a river where the ice thaws and breaks up combines parallelism and symbolism: the rising of the crowd and the breaking of the ice are linked to each other. As you watch the film, note <b>what the cuts want you to feel</b> and through which sequence of shots they achieve it.</p>"
+    },
+    {
+      "baslik": "Connection",
+      "html": "<p>Pudovkin’s idea of “linkage” is the systematic form of yesterday’s Kuleshov effect, and it sets up a direct debate with Eisenstein’s montage of “collision,” which we will see next week.</p>"
+    }
+  ],
+  "sorular": [
+    "Why does Pudovkin argue that a filmed stage scene is not yet “cinema”? Explain using the concept of “plastic material.”",
+    "Choose two of the five types of relational editing and, for each, give an example from a film you have seen (other than Pudovkin’s).",
+    "In a single paragraph, explain the difference between Pudovkin’s idea of “linkage” and Eisenstein’s idea of “collision,” using one pair of shots."
+  ],
+  "soru_baslik": "Today’s 3 questions",
+  "gozlem": "Pick a 30-second stretch of a TV series or news broadcast you watched today. Count the cuts and, for each cut, note in a single word where your attention is directed (face, hand, object, place…). Then ask yourself: were these cuts imitating an “observer’s natural gaze,” or were they setting up a contrast or a symbol?",
+  "terimler": [
+    {
+      "tr": "Yapıcı montaj",
+      "en": "constructive editing",
+      "tanim": "Building a scene step by step out of pieces of film selected like bricks."
+    },
+    {
+      "tr": "Plastik malzeme",
+      "en": "plastic material",
+      "tanim": "The image material we see on the screen: not reality itself, but what the director has selected and shaped."
+    },
+    {
+      "tr": "İlişkisel montaj",
+      "en": "relational editing",
+      "tanim": "Linking shots to one another through contrast, parallelism, symbolism, simultaneity, and leitmotif."
+    },
+    {
+      "tr": "Bağlantı",
+      "en": "linkage",
+      "tanim": "In Pudovkin, the way shots complete one another like links in a chain, accumulating meaning."
+    },
+    {
+      "tr": "Çarpışma",
+      "en": "collision",
+      "tanim": "In Eisenstein, the birth of a new concept from the clash of two shots."
+    },
+    {
+      "tr": "Eşzamanlılık",
+      "en": "simultaneity",
+      "tanim": "Building suspense by intercutting two events that happen at the same time."
+    }
+  ],
+  "filmler": [
+    {
+      "ad": "Mat",
+      "yil": 1926,
+      "yonetmen": "Vsevolod Pudovkin"
+    }
+  ],
+  "yarin": "Tomorrow we move on to Dziga Vertov’s texts “WE: Variant of a Manifesto” and “Kinoks: A Revolution”: a radical conception of cinema that rejects acting and fiction and sees the camera as a “Kino-Eye” (<i>kino-glaz</i>) superior to the human eye."
+}

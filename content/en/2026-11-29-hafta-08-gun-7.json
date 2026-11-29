@@ -1,0 +1,173 @@
+{
+ "hafta": 8,
+ "gun": 7,
+ "tarih": "2026-11-29",
+ "tur": "sinav",
+ "baslik": "Quiz day — Soviet Montage I: Kuleshov, Pudovkin, Vertov",
+ "tek_cumle": "This week you learned the three different answers three Soviet filmmakers gave to the same question — is meaning born inside the shot, or between shots? — and today we test whether you can tell those answers apart.",
+ "bolumler": [
+  {
+   "baslik": "Quick review",
+   "html": "<p><b>Kuleshov</b> argued that editing (<i>montage</i>) is the true material of cinema: a single shot on its own is neutral and takes its meaning from the shot placed next to it. The Kuleshov effect and creative geography are two experimental proofs of this idea. <b>Pudovkin</b> turned the idea into a system of craft: shots are laid one on top of another like bricks, and editing is a linkage that guides the viewer’s attention step by step. <b>Vertov</b>, by contrast, rejected fiction cinema wholesale; he declared that the camera is an eye superior to the human eye, and that the filmmaker’s task is to catch life unawares and to organize these fragments through intervals. This week’s films show the two poles: <i>Mat</i> (Pudovkin, 1926) builds an emotional narrative through linkage editing, while <i>Man with a Movie Camera</i> (Vertov, 1929) leaves behind narrative, actors and intertitles and takes cinema itself as its subject.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "soru": "Which of the following is the core claim of the Kuleshov experiment?",
+   "secenekler": [
+    "A good actor can convey every emotion with a single facial expression.",
+    "The meaning of a shot arises largely from the shot it is juxtaposed with.",
+    "The moment viewers notice the editing, they lose their belief in the film.",
+    "A long, uninterrupted shot conveys reality better than editing does."
+   ],
+   "dogru": 1,
+   "aciklama": "For Kuleshov, a shot on its own is neutral; its meaning arises from juxtaposition."
+  },
+  {
+   "soru": "What does “creative geography” mean?",
+   "secenekler": [
+    "Shooting the film in real locations, outside the studio.",
+    "Introducing the viewer to the space with maps and intertitles.",
+    "Shots filmed in different places being perceived, through editing, as a single, continuous space.",
+    "The camera showing a space from above, in a bird’s-eye view."
+   ],
+   "dogru": 2,
+   "aciklama": "Pieces filmed in different places create, through editing, the illusion of a single, continuous space."
+  },
+  {
+   "soru": "In the example Hitchcock gave Truffaut, how does he say a smiling old man will be perceived if his shot is followed by a young woman in a bikini?",
+   "secenekler": [
+    "As a tender grandfather.",
+    "As a lecherous, dirty old man.",
+    "As a neutral face that carries no emotion.",
+    "As someone who is frightened."
+   ],
+   "dogru": 1,
+   "aciklama": "Hitchcock says the same smile reads as tender after a woman with a baby, and as lecherous after a girl in a bikini."
+  },
+  {
+   "soru": "Which comparison best sums up Pudovkin’s idea of editing?",
+   "secenekler": [
+    "Shots are sparks that collide with one another.",
+    "Shots are bricks laid in sequence to form a structure.",
+    "Shots are windows, each a complete world in itself.",
+    "Shots are raw documents that should never be put in any order."
+   ],
+   "dogru": 1,
+   "aciklama": "In Pudovkin, shots are laid like bricks; collision (A) is Eisenstein’s model — that’s next week."
+  },
+  {
+   "soru": "Which of the following is not one of Pudovkin’s methods of “relational editing”?",
+   "secenekler": [
+    "Contrast",
+    "Parallelism",
+    "Simultaneity",
+    "Jump cut"
+   ],
+   "dogru": 3,
+   "aciklama": "The jump cut is not on Pudovkin’s list; contrast, parallelism, symbolism, simultaneity and leitmotif are."
+  },
+  {
+   "soru": "Pudovkin suggests conveying a prisoner’s joy not through the actor’s laughing face but through images such as a rushing brook, sunlight glinting on water and a laughing child. What does this suggestion show?",
+   "secenekler": [
+    "That Pudovkin considered acting entirely unnecessary.",
+    "That emotion can be built less through the actor’s face than through the linkage of shots.",
+    "That Pudovkin preferred documentary to fiction.",
+    "That shots produce a new concept when they collide."
+   ],
+   "dogru": 1,
+   "aciklama": "Emotion is built less through the actor’s face than through linking images that carry associations; acting is not unnecessary (A is wrong)."
+  },
+  {
+   "soru": "What does Vertov’s manifesto “WE” (1922) primarily oppose?",
+   "secenekler": [
+    "Sound cinema.",
+    "State support for documentary films.",
+    "The fictional film-drama built on actors, scripts and sets.",
+    "The use of editing in cinema."
+   ],
+   "dogru": 2,
+   "aciklama": "Vertov rejects the fictional film-drama built on the trio of actor, script and set; his target is fiction, not editing (D)."
+  },
+  {
+   "soru": "What does Vertov’s concept of Kino-Eye (<i>Kino-Glaz</i>) express?",
+   "secenekler": [
+    "Viewers identifying with the hero while watching a film.",
+    "The camera as an instrument of perception that goes beyond the limits of the human eye and can catch life unawares.",
+    "The director placing the camera at the actor’s point of view.",
+    "A film critic analyzing a film shot by shot."
+   ],
+   "dogru": 1,
+   "aciklama": "Kino-Eye is the camera’s perception, which goes beyond the limits of the human eye and catches life unawares."
+  },
+  {
+   "soru": "What does Vertov’s theory of intervals (<i>teoriya intervalov</i>) emphasize?",
+   "secenekler": [
+    "The intertitles placed between the parts of a film.",
+    "The breaks during a screening when the reels are changed.",
+    "Not so much the shots themselves as the movement and relation in the passage from one shot to the next.",
+    "That every shot should be the same length."
+   ],
+   "dogru": 2,
+   "aciklama": "Intervals are the movement and relation of the passage between shots; they are not intertitles (A)."
+  },
+  {
+   "soru": "In <i>Man with a Movie Camera</i>, what is the main function of the section in which the editor Svilova cuts strips of film at her table and frozen frames are then set in motion?",
+   "secenekler": [
+    "To add a romantic subplot to the film.",
+    "To make the film’s own production process visible, reminding viewers that the image is produced (reflexivity).",
+    "To hide the technical flaws of the period.",
+    "To refute the Kuleshov effect."
+   ],
+   "dogru": 1,
+   "aciklama": "The editing-table scene shows the film’s own production; this is reflexivity."
+  }
+ ],
+ "soru_baslik": "Short-answer questions (from the syllabus) — answer each in 3–5 sentences",
+ "sorular": [
+  "What does the Kuleshov experiment claim to prove? (Devote one sentence to the experiment’s limits as evidence, too.)",
+  "What is Pudovkin’s idea of “linkage”?",
+  "What is Kino-Eye (<i>Kino-Glaz</i>)?"
+ ],
+ "ipuclari": [
+  "That meaning arises from juxtaposition; keep in mind that the experiment’s original film is lost and that the accounts of it don’t agree with one another.",
+  "Shots chained together like bricks, the management of the viewer’s attention, the types of relational editing.",
+  "A camera that surpasses the human eye, life caught unawares, opposition to fiction, organization through intervals."
+ ],
+ "analiz": "<p><b>Task:</b> Analyze how <i>Man with a Movie Camera</i> shows its own filmmaking process — its reflexivity.</p><p><b>Length:</b> 600–900 words.</p><p><b>Roadmap:</b></p><ul><li><b>Choose scenes (at least three):</b> the empty movie theater filling up and the orchestra getting ready at the opening; the moments when the cameraman shoots from dangerous angles; Svilova’s editing table and the frozen frames coming to life; the trick shot at the end in which the camera walks off on its own on its tripod (stop-motion).</li><li><b>Ask of each scene:</b> What is the viewer shown here, and what are they <i>reminded</i> of? How is it revealed that the image is a product of labor and of machines?</li><li><b>Connect to the manifestos:</b> How do Vertov’s opposition to fictional illusion, his view of the filmmaker as a producer like a factory worker, and the idea of Kino-Eye explain these choices?</li><li><b>Discuss the tension:</b> Is there a contradiction between the claim to “catch life unawares” and the moments in the film that are plainly edited, even staged? Does reflexivity hide this contradiction, or lay it out honestly?</li><li><b>Compare (one paragraph):</b> Point out the difference between the linkage editing of <i>Mat</i>, which draws viewers into the story, and Vertov’s editing, which keeps viewers constantly aware that they are “watching a film.”</li></ul><p>Evaluation criteria: using the concepts correctly, supporting your claim with concrete scenes, and analyzing rather than summarizing.</p><p><b>Write down your answers before you compare notes.</b></p>",
+ "terimler": [
+  {
+   "tr": "Kuleshov etkisi",
+   "en": "Kuleshov effect",
+   "tanim": "The same shot taking on a different meaning and emotion depending on the shot placed next to it."
+  },
+  {
+   "tr": "Yaratıcı coğrafya",
+   "en": "creative geography",
+   "tanim": "Making shots filmed in different places be perceived, through editing, as a single space."
+  },
+  {
+   "tr": "Bağlantı / ilişkisel kurgu",
+   "en": "linkage / relational editing",
+   "tanim": "Pudovkin’s idea of chaining shots together so as to guide the viewer’s attention and emotion step by step."
+  },
+  {
+   "tr": "Kino-Göz",
+   "en": "Kino-Eye",
+   "orijinal": "Kino-Glaz",
+   "tanim": "For Vertov, the camera-eye, superior to the human eye, that catches life unawares and reorganizes it."
+  },
+  {
+   "tr": "Aralıklar",
+   "en": "intervals",
+   "orijinal": "intervaly",
+   "tanim": "In Vertov, the passage between shots, which is where meaning and rhythm are carried."
+  },
+  {
+   "tr": "Refleksivite",
+   "en": "reflexivity",
+   "tanim": "A film making visible its own making, its apparatus or the process of its being watched."
+  }
+ ],
+ "yarin": "Week 9 begins — the second face of Soviet montage: through Eisenstein’s essay “The Cinematographic Principle and the Ideogram,” editing in which shots do not link but collide."
+}
