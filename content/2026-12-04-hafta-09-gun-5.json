@@ -1,0 +1,85 @@
+{
+  "hafta": 9,
+  "gun": 5,
+  "tarih": "2026-12-04",
+  "tur": "ders",
+  "baslik": "Beş montaj yöntemi — metrikten entelektüele (Eisenstein)",
+  "okuma": "Sergei Eisenstein, “Methods of Montage” (1929) — Cuma okuması.",
+  "tek_cumle": "<i>Eisenstein montajı tek bir teknik olarak değil, en basitinden (çekim uzunluğu) en karmaşığına (kavram) uzanan beş basamaklı bir merdiven olarak düşünür ve her üst basamağın alttakileri içinde taşıdığını savunur.</i>",
+  "bolumler": [
+    {
+      "baslik": "Anlatım",
+      "html": "<p>Bu hafta iki metinde Eisenstein’ın temel tezini kurduk: anlam, çekimlerin çarpışmasından doğar. Dün bu çarpışmanın nerede kurulabileceğinin kataloğunu gördük. Bugünkü metin aynı soruyu başka bir yönden sorar: çarpışmayı hangi ölçüte göre düzenlersin? Bir kesmeyi neye göre yaparsın: saniyeye mi, kadrajdaki harekete mi, ışığın tonuna mı, yoksa seyircinin zihninde doğacak fikre mi? Eisenstein bu soruya beş montaj yöntemiyle cevap verir.</p><p><b>1. Metrik montaj</b> (<i>metric montage</i>; Rusça: метрический монтаж / <i>metricheskiy montazh</i>). En temel ölçüt çekimlerin mutlak uzunluğudur. Çekimler, müzikteki ölçüler gibi, belirli bir formüle göre birbirine eklenir: örneğin her çekim bir öncekinin yarısı kadar uzunsa ritim hızlanır ve gerilim artar. Burada çekimin içinde ne olduğu ikincildir; belirleyici olan süredir. Eisenstein bu yöntemi “ilkel” sayar ama küçümsemez: seyircinin bedeninde hızlanan bir nabız etkisi yaratır. Zaafı da açıktır: ölçü fazla karmaşıklaşırsa seyirci onu hissetmez, yalnızca bir kargaşa görür.</p><p><b>2. Ritmik montaj</b> (<i>rhythmic montage</i>). Burada çekimin uzunluğu artık soyut bir formülle değil, çekimin içindeki hareketle belirlenir. Kesme, kadrajdaki hareketin ritmine göre yapılır; hatta bu ritim kesme ritmine karşı da işleyebilir. Eisenstein’ın kendi örneği Odessa merdivenleridir: askerlerin aşağı inen adımlarının düzenli vuruşu, kesmelerin metrik düzenini bilerek bozar; gerilim tam da bu iki ritmin uyuşmamasından doğar. Sonra bebek arabası merdivenden yuvarlanmaya başlayınca hareket bir sonraki düzeye geçer: adımlar yerine aşağı doğru hızlanan bir yuvarlanma gelir.</p><p><b>3. Tonal montaj</b> (<i>tonal montage</i>). Üçüncü basamakta ölçüt artık hareketin hızı değil, çekimin duygusal “tonu”dur, yani çekimin baskın niteliği: ışığın yumuşaklığı, biçimlerin keskinliği, görüntünün titreşimi. Eisenstein’ın örneği yine <i>Potemkin</i>’den: öldürülen denizci Vakulinchuk’un yasından önceki liman sisi sekansı. Sisli suyun hafif dalgalanması, demirli teknelerin yavaş salınımı, gri ve yumuşak ışık; çekimler bu ortak “hüzünlü” titreşime göre bir araya getirilir. Ortada büyük bir hareket yoktur; yine de sekansın bir duygusal yönü vardır.</p><p><b>4. Üst-tonal montaj</b> (<i>overtonal montage</i>; Rusça: обертонный монтаж / <i>obertonnyy montazh</i>). Eisenstein burada müzikten bir kavram ödünç alır: bir nota çalındığında yalnızca o temel ses değil, onunla birlikte tınlayan armonikler (üst sesler) de duyulur. Bir çekimin de baskın bir tonu vardır, ama onun yanında ikincil uyarımları da vardır: dokusu, ışığın küçük ayrıntıları, ritmin yan etkileri. Üst-tonal montaj, bu ikincil uyarımların hepsinin toplamını hesaba katar. Eisenstein’ın örneği <i>Staroye i novoye</i> (<i>Eski ve Yeni</i>, 1929) filmindeki dinî tören sekansıdır: tek bir “ton” yerine yorgunluk, sıcak, coşku ve umutsuzluğun üst üste bindiği karmaşık bir bütün. Eisenstein bunun seyirci tarafından düşünülerek değil, neredeyse bedensel bir algıyla, “fizyolojik” olarak hissedildiğini söyler.</p><p><b>5. Entelektüel montaj</b> (<i>intellectual montage</i>). Merdivenin en üst basamağı dün gördüğümüz entelektüel sinemanın tekniğidir. Burada çarpışan şeyler artık uzunluk, hareket ya da ton değil, kavramlardır. Üst-tonal montaj duyguların armoniklerini işler; entelektüel montaj aynı mantığı düşüncenin armoniklerine taşır. Eisenstein’ın örneği <i>Oktyabr</i>’daki “tanrılar” sekansıdır: Barok bir İsa heykelinden giderek daha ilkel görünen putlara uzanan dizi, tek bir kavramı (tanrı fikrinin göreliliğini) seyircinin zihninde kurmaya çalışır.</p><p><b>Neden önemli?</b> Bu metnin en önemli fikri sıralamanın kendisidir. Eisenstein beş yöntemi birbirinin alternatifi olarak görmez; her yöntem bir alttakini içerir ve aşar. Ritmik montaj metrik ölçüyü bozmak için önce onu bilmelidir; tonal montaj hareketin ritmini de taşır; entelektüel montaj da bütün bu bedensel ve duygusal katmanlara dayanır. Böylece Eisenstein, montajı “nasıl keserim” sorusundan çıkarıp seyirciyi bedenden duyguya, duygudan düşünceye taşıyan bir etki sistemine dönüştürür.</p><p><b>Eleştirel not.</b> Bu sistem çok iddialıdır, ama iki soruyu açık bırakır. Birincisi: üst-tonal etki gerçekten ölçülebilir mi, yoksa yönetmenin sezgisine verilmiş bilimsel görünümlü bir ad mı? Eisenstein’ın müzik ve fizyoloji benzetmeleri ilham vericidir, ama bir kanıt değildir. İkincisi: dün de gördüğümüz gibi, bütün sistem seyircinin tepkisini önceden hesaplanabilir sayar. Gelecek haftalarda Bazin bu varsayıma, yani yönetmenin seyirciyi belirlenmiş bir sonuca taşıyabileceği fikrine, doğrudan itiraz edecek.</p>"
+    },
+    {
+      "baslik": "Örnek: Odessa merdivenleri, beş katman",
+      "html": "<p>Analiz görevine hazırlık olarak Odessa merdivenleri sekansını bugün tek bir soruyla izle: hangi anda hangi yöntem baskın? Sekansın açılışında kesmeler görece sakindir; askerler göründüğünde çekimler kısalır ve sayısı artar: bu metrik katmandır. Çizmelerin merdivendeki ritmik inişi ile kaçan kalabalığın düzensiz hareketi birbirine karşı kesilir: bu ritmik katmandır. Merdivenlerin gri taşı, gölgelerin uzunluğu, kalabalığın dağınık beyaz kıyafetleri sekansa soğuk ve tehditkâr bir ton verir: tonal katman. Bu tonların üstüne, çocuğunu kucağında taşıyan anne, yuvarlanan bebek arabası ve kırık gözlüklü kadın gibi bedensel tepki uyandıran ayrıntılar eklenir: üst-tonal katman. Ve sekans, geminin ateşi ve ardından gelen taş aslanlarla bir fikre bağlanır: halk uyanıyor. Tek bir sekansta beş katmanın hepsi var, ama hepsi aynı anda değil. Asıl çözümleme, hangisinin ne zaman öne geçtiğini görmektir.</p>"
+    },
+    {
+      "baslik": "Bağlantı",
+      "html": "<p>Bugünkü beş yöntem, Hafta 8’deki Pudovkin’in “bağlantı” anlayışının tam karşısında durur ve birkaç hafta sonra Bazin’in montaj eleştirisinin ana hedefi olacaktır.</p>"
+    }
+  ],
+  "sorular": [
+    "Beş montaj yöntemini sırayla say ve her biri için montajın hangi ölçüte göre yapıldığını tek cümleyle yaz.",
+    "Eisenstein neden üst basamaktaki yöntemin alttakini “içerdiğini” söyler? Ritmik montaj ile metrik montaj arasındaki ilişki üzerinden açıkla.",
+    "Üst-tonal montaj kavramı müzikten ödünç alınmıştır. Bu benzetme sana neyi açıklıyor, neyi belirsiz bırakıyor?"
+  ],
+  "soru_baslik": "Bugünün 3 sorusu",
+  "gozlem": "Bugün izlediğin bir fragman, reklam ya da kısa video içinde art arda gelen 5–6 kesmeyi seç. Kesmelerin hangi ölçüte göre yapıldığını tahmin et ve tek satırla yaz: “Baskın yöntem: … (metrik / ritmik / tonal / üst-tonal / entelektüel) — Neden: …”. Bonus: Fragmanlarda hızlanan kesmeler çoğu zaman metriktir; bunu fark edip edemediğine bak.",
+  "terimler": [
+    {
+      "tr": "Metrik montaj",
+      "en": "metric montage",
+      "orijinal": "metricheskiy montazh (метрический монтаж, Rus.)",
+      "tanim": "Çekimlerin içeriğinden bağımsız olarak, mutlak uzunluklarına ve bir ölçü formülüne göre birbirine eklenmesi."
+    },
+    {
+      "tr": "Ritmik montaj",
+      "en": "rhythmic montage",
+      "tanim": "Kesmenin çekim içindeki hareketin ritmine göre yapılması; bu ritim kesme ritmiyle çatışabilir."
+    },
+    {
+      "tr": "Tonal montaj",
+      "en": "tonal montage",
+      "tanim": "Çekimlerin baskın duygusal tonlarına (ışık, biçim, titreşim) göre bir araya getirilmesi."
+    },
+    {
+      "tr": "Üst-tonal montaj",
+      "en": "overtonal montage",
+      "orijinal": "obertonnyy montazh (обертонный монтаж, Rus.)",
+      "tanim": "Bir çekimin baskın tonunun yanında taşıdığı bütün ikincil uyarımların toplamını hesaba katan montaj."
+    },
+    {
+      "tr": "Entelektüel montaj",
+      "en": "intellectual montage",
+      "tanim": "Kavramların çarpışmasıyla seyircinin zihninde soyut bir fikir kuran montaj."
+    },
+    {
+      "tr": "Üst ses / armonik",
+      "en": "overtone / harmonic",
+      "tanim": "Müzikte temel sesle birlikte tınlayan ikincil sesler; Eisenstein’ın üst-tonal montaj benzetmesinin kaynağı."
+    }
+  ],
+  "filmler": [
+    {
+      "ad": "Bronenosets Potyomkin",
+      "yil": 1925,
+      "yonetmen": "Sergei Eisenstein",
+      "not": "Potemkin Zırhlısı"
+    },
+    {
+      "ad": "Staroye i novoye",
+      "yil": 1929,
+      "yonetmen": "Sergei Eisenstein",
+      "not": "Eski ve Yeni"
+    },
+    {
+      "ad": "Oktyabr",
+      "yil": 1928,
+      "yonetmen": "Sergei Eisenstein",
+      "not": "Ekim"
+    }
+  ],
+  "yarin": "Yarın film günü: Potemkin Zırhlısı, Oktyabr ve The Godfather’ın vaftiz sekansı için spoiler vermeyen bir izleme rehberi hazırlayacağım."
+}

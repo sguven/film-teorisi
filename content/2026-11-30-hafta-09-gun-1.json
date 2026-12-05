@@ -1,0 +1,80 @@
+{
+  "hafta": 9,
+  "gun": 1,
+  "tarih": "2026-11-30",
+  "tur": "ders",
+  "baslik": "İdeogramdan montaja — Eisenstein ve Japon yazısı (1. bölüm)",
+  "okuma": "Sergei Eisenstein, “The Cinematographic Principle and the Ideogram” (1929) — Pazartesi–Salı okumasının ilk yarısı.",
+  "tek_cumle": "Eisenstein’a göre montaj, iki çekimi art arda dizmek değil; Japon ideogramında “su” ile “göz”ün yan yana gelip “ağlamak” kavramını doğurması gibi, iki görüntünün birleşip hiçbirinde tek başına bulunmayan yeni bir anlam üretmesidir.",
+  "bolumler": [
+    {
+      "baslik": "Anlatım",
+      "html": "<p>Geçen hafta Kuleshov ve Pudovkin’le Sovyet montaj düşüncesine girdik. Bu hafta o geleneğin en kuramsal, en iddialı ve en kavgacı ismiyle tanışıyoruz: Sergei Eisenstein. Bugünkü metin ilk bakışta tuhaf bir yerden başlar. Eisenstein, Japon sineması üzerine yazılmış bir broşüre sonsöz yazmaktadır ve hemen bir paradoks ortaya atar: Japonya’nın sineması vardır ama gerçek anlamda sinemasal (<i>cinematic</i>) değildir; oysa Japon kültürünün kendisi — yazısı, şiiri, resmi, tiyatrosu — sinemanın temel ilkesiyle doludur. Yani Eisenstein Japon filmlerine değil, Japon kültürüne bakarak sinemanın ne olduğunu anlatmaya girişir.</p><p>Bu ilke montajdır (<i>montage</i>; Rusça <i>montazh</i>). Eisenstein bunu kanıtlamak için yazıya, özellikle de Çin kökenli Japon ideogramına (<i>ideogram</i>; kendisi “hiyeroglif” de der) yönelir. İdeogramların en eski katmanı, nesnelerin basit resimleridir: bir göz, bir kulak, bir köpek, bir ağız. Bunlara tasvir edilebilir (<i>depictable</i>) işaretler diyebiliriz; neyi gösteriyorlarsa odur. Ama yazının asıl ilginç katmanı, iki basit işaretin birleşmesiyle oluşan bileşik işaretlerdir. Eisenstein’ın verdiği örneklerin mantığı şöyledir: “su” işaretiyle “göz” işareti yan yana gelince “ağlamak” anlamı doğar; “kulak” ile “kapı” birleşince “dinlemek”; “ağız” ile “köpek” birleşince “havlamak”.</p><p>Burada üç şeye dikkat et. Birincisi, her bir parça somut bir nesnedir ve bir görüntüye karşılık gelir. İkincisi, ortaya çıkan anlam artık bir nesne değil, bir eylem ya da kavramdır: ağlamak çizilemez, ama gözyaşı akan bir göz çizilebilir. Üçüncüsü ve en önemlisi, sonuç parçaların toplamı değildir. Eisenstein bunu aritmetik bir benzetmeyle söyler: iki işaretin birleşmesi bir toplam (<i>sum</i>) değil, bir çarpım (<i>product</i>) gibidir; yani başka bir boyuta, başka bir düzeye geçilir. “Su + göz”, “sulu bir göz” demek değildir; “keder”, “ağlamak” gibi soyut bir şeydir.</p><p>Ve Eisenstein’ın sıçrayışı tam burada gelir: “İşte bu montajdır.” Bir film çekimi de ideogramın parçası gibidir; kamera her zaman somut bir şeyi, tasvir edilebilir bir şeyi kaydeder. Ama sinema kavramları, düşünceleri, duyguları göstermek istiyorsa, bunu tek bir çekimle yapamaz; iki çekimi öyle bir araya getirmelidir ki aralarındaki ilişki, hiçbirinin içinde olmayan bir üçüncü anlam üretsin. Montaj, görüntüden kavrama giden yoldur. Eisenstein buna ileride entelektüel montaj (<i>intellectual montage</i>) adını verecek; bu hafta Cuma bunu beş montaj yönteminin en üst basamağı olarak göreceğiz.</p><p>Eisenstein aynı mantığı Japon kısa şiirinde de bulur. Haikuda (ve daha uzun kardeşi tankada) birkaç yalın imge — bir dal, bir karga, bir sonbahar akşamı — yan yana konur ve okurda bu imgelerin hiçbirine indirgenemeyen bir duygu ya da ruh hâli belirir. Eisenstein haikuyu bu yüzden “montaj ifadeleri” gibi okur: imgeler kurgu birimleridir, şiirin anlamı onların birleşiminden doğar. Burada ideogramın kavramsal kesinliği yerine daha duygusal, daha atmosferik bir sonuç vardır; ama yapı aynıdır.</p>"
+    },
+    {
+      "baslik": "Eisenstein neye karşı çıkıyor?",
+      "html": "<p>Bu metnin sessiz rakibi, montajı bir dizme işi olarak gören anlayıştır. Geçen hafta gördüğümüz Pudovkin, çekimleri bir binanın tuğlaları gibi düşünür: her çekim bir parça bilgi taşır, kurgucu onları sırayla dizerek anlatıyı kurar. Bu anlayışta montaj bağlantıdır (<i>linkage</i>). Eisenstein ise ideogram örneğiyle şunu söyler: anlam parçaların içinde hazır durmaz, parçaların karşılaşmasında patlar. Bu karşılaşmayı yarın ve Çarşamba “çarpışma” ya da çatışma (<i>collision / conflict</i>) olarak adlandıracak. Bugün bu kavgayı sadece adlandırıyoruz; yarın metnin ikinci yarısında Eisenstein’ın bunu çekimin kendi içine kadar nasıl taşıdığını göreceğiz.</p><p>Bir ikinci rakip daha var: sinemayı tiyatronun ya da edebiyatın filme alınmış hâli sayan, kamerayı sadece kayıt aracı gören anlayış. Eisenstein için sinemanın kendine özgü dili kayıtta değil, birleştirmededir. Bu yüzden bu metin, sinemanın bir sanat olarak özerkliğini savunan büyük argümanlardan biridir.</p>"
+    },
+    {
+      "baslik": "Neden önemli?",
+      "html": "<p>Çünkü burada ilk kez açıkça şu iddia ortaya atılıyor: sinema yalnızca gördüğümüzü göstermez, görmediğimizi — kavramları, fikirleri — düşündürebilir. Bu, sinemayı bir düşünme aracı olarak ciddiye alan tüm sonraki kuramların ön koşuludur. Aynı zamanda tartışmalı bir iddiadır: görüntünün anlamını yönetmen bu kadar sıkı kontrol ederse izleyiciye ne kalır? Bu soruyu gelecek hafta Bazin soracak.</p>"
+    },
+    {
+      "baslik": "Örnek: Potemkin’in taş aslanları",
+      "html": "<p>Haftanın filmi <i>Bronenosets Potyomkin</i>’de (Potemkin Zırhlısı, 1925), Odessa merdivenleri katliamından sonra zırhlı, şehirdeki askeri karargâhı topa tutar. Hemen ardından üç kısa çekim gelir: uyuyan bir taş aslan heykeli, başını kaldırmış bir taş aslan, ayağa kalkmış ve kükrüyormuş gibi duran bir taş aslan. Bunlar aslında üç ayrı heykeldir; hiçbiri hareket etmez. Ama ardı ardına kurgulandıklarında tek bir aslan uyanıp ayağa kalkıyormuş gibi görünür. Daha önemlisi, ortaya çıkan anlam “aslan” değildir: “taşlar bile kükredi”, “uyuyan halk ayaklandı” gibi bir kavramdır. Tıpkı “su + göz = ağlamak” gibi: üç somut, tasvir edilebilir görüntü; ortada hiçbirinde bulunmayan, tasvir edilemez bir fikir. Filmi izlerken bu üç çekimi tek tek dondurup bak: her biri tek başına sadece bir heykel fotoğrafıdır.</p>"
+    },
+    {
+      "baslik": "Bağlantı",
+      "html": "<p>Bu fikir, geçen haftanın Kuleshov etkisini (iki çekimin yan yana gelince yeni anlam üretmesi) radikalleştirir ve gelecek hafta Bazin’in “kurguyu değil, gerçekliğin bütünlüğünü koru” itirazına doğrudan hedef olur.</p>"
+    }
+  ],
+  "sorular": [
+    "Eisenstein, iki ideogramın birleşmesinin bir “toplam” değil bir “çarpım” olduğunu söyler. Bu ayrımı kendi kelimelerinle, bir örnekle açıkla.",
+    "“Tasvir edilebilir” ile “tasvir edilemez” arasındaki ayrım, sinemanın neyi gösterip neyi gösteremeyeceği konusunda bize ne söyler?",
+    "Pudovkin’in tuğla benzetmesiyle Eisenstein’ın ideogram benzetmesi arasındaki fark nedir? Hangisi izleyiciye daha çok iş bırakır?"
+  ],
+  "soru_baslik": "Bugünün 3 sorusu",
+  "gozlem": "Bugün izlediğin bir reklamda, dizide ya da sosyal medya videosunda iki ardışık çekimin birleşerek, ikisinde de tek başına olmayan bir fikir ürettiği bir an bul (ör. bir ürün çekiminden hemen sonra gülümseyen bir yüz → “mutluluk”). Bunu “A + B = kavram” biçiminde bir satıra yaz. Sonra kendine sor: bu bir toplam mı, yoksa gerçekten bir çarpım mı?",
+  "terimler": [
+    {
+      "tr": "Montaj",
+      "en": "montage",
+      "orijinal": "montazh (монтаж, Rus.)",
+      "tanim": "Çekimleri birleştirerek, tek tek çekimlerde bulunmayan anlam ve etki üretme işlemi."
+    },
+    {
+      "tr": "İdeogram / hiyeroglif",
+      "en": "ideogram / hieroglyph",
+      "tanim": "Sesi değil bir nesneyi ya da kavramı gösteren yazı işareti; Eisenstein’ın montaj modeli."
+    },
+    {
+      "tr": "Tasvir edilebilir / tasvir edilemez",
+      "en": "depictable / undepictable",
+      "tanim": "Görüntüyle doğrudan gösterilebilen nesne ile ancak birleşimle düşündürülebilen kavram arasındaki ayrım."
+    },
+    {
+      "tr": "Bağlantı",
+      "en": "linkage",
+      "tanim": "Pudovkin’in, çekimleri tuğla gibi art arda dizerek anlam kurma anlayışı."
+    },
+    {
+      "tr": "Çarpışma / çatışma",
+      "en": "collision / conflict",
+      "tanim": "Eisenstein’a göre anlamın, iki öğenin karşılaşmasındaki gerilimden doğması."
+    },
+    {
+      "tr": "Entelektüel montaj",
+      "en": "intellectual montage",
+      "tanim": "Görüntülerin birleşiminden soyut bir kavram ya da düşünce üreten montaj türü."
+    }
+  ],
+  "filmler": [
+    {
+      "ad": "Bronenosets Potyomkin",
+      "yil": 1925,
+      "yonetmen": "Sergei Eisenstein",
+      "not": "Potemkin Zırhlısı"
+    }
+  ],
+  "yarin": "Metnin ikinci yarısı: Eisenstein çatışmayı çekimin içine taşıyor — kadraj, Japon resmi ve Kabuki oyunculuğu üzerinden “çekim bir montaj hücresidir” fikri."
+}

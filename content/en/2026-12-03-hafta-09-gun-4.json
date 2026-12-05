@@ -1,0 +1,78 @@
+{
+  "hafta": 9,
+  "gun": 4,
+  "tarih": "2026-12-03",
+  "tur": "ders",
+  "baslik": "A catalogue of conflict — from inside the shot to thought (Eisenstein, part 2)",
+  "okuma": "Sergei Eisenstein, “A Dialectic Approach to Film Form” (1929) — second half of the Wednesday–Thursday reading.",
+  "tek_cumle": "<b>Eisenstein looks for conflict not only between two shots but also inside a single shot; and he claims these conflicts can rise from emotion (the stone lions) to thought (intellectual cinema).</b>",
+  "bolumler": [
+    {
+      "baslik": "Lecture",
+      "html": "<p>Yesterday we saw the philosophical foundation of the text: art is conflict, and montage is the collision of independent shots. In today’s half, Eisenstein comes down from abstract principle to craft. His question is: where, concretely, can a director build this conflict? His answer is a long inventory that reads almost like an engineer’s checklist.</p><p><b>1. Conflict inside the shot.</b> Eisenstein first returns to yesterday’s idea of the “cell”: the shot is the smallest unit of montage and carries tension within itself. He lists the types of this intra-shot conflict: graphic conflict (lines and directions set against each other, for example a figure cutting vertically across a diagonal staircase), conflict of planes and volumes (foreground against background, heavy mass against emptiness), spatial conflict (depth against surface), conflict of lighting (light and darkness meeting inside the frame) and conflict of tempo (fast and slow movements together in the frame). The important point: these conflicts do not exist in the frame “by themselves”; the director builds them through composition.</p><p><b>2. Conflict between the object and the camera.</b> The second part of the list is more interesting, because here the conflict is between the thing filmed and the instrument filming it. The object can clash with the camera angle: an unusual angle tears the object out of its “natural” state and reinterprets it. The object can clash with its optical nature: the optical distortion created by a wide-angle lens can make a face or a space menacing. An event can clash with its temporal nature: slow motion or accelerated motion takes a movement out of its everyday rhythm. And finally the whole visual structure can clash with another domain: here Eisenstein points to sound. As he argued in the statement on sound he had signed a year earlier with Pudovkin and Alexandrov, he wants sound not to imitate the image but to set up a relation of counterpoint with it.</p><p>The idea behind this list is radical: everything that could be counted as a “flaw” of cinema (the arbitrary edges of the frame, the distortion of the lens, the elasticity of time) is in fact a tool for producing meaning. Eisenstein’s goal is not to record reality as it is; it is to break reality apart with these tools and rebuild it.</p><p><b>3. Emotional dynamization: the stone lions.</b> Then the text climbs a step higher. Conflict can produce not only a formal tension but an emotional leap. The famous example comes from Potemkin: after the massacre on the Odessa Steps, the battleship shells the headquarters, and Eisenstein cuts together three separate marble lion statues in a row: sleeping, raising its head, rising to its feet. Three separate statues become, in montage, a single lion waking and leaping up. The illusion-of-movement model we saw yesterday works here exactly: the collision of three motionless images produces a movement. But the meaning of this movement is metaphorical: even stone rebels, the sleeping people rise.</p><p><b>4. Towards intellectual cinema.</b> The last step of the text is the most ambitious. If collision can produce an emotion, it can also produce a concept. Eisenstein argues that a cinema is possible in which an abstract thought is built in the viewer’s mind directly through the conflict of images: intellectual cinema. Its laboratory is <i>Oktyabr</i> (<i>October</i>, 1928): in the sequence that begins with General Kornilov’s slogan “In the name of God and country”, Eisenstein cuts from a Baroque statue of Christ to images of gods and idols that look increasingly “primitive”. No shot says “the concept of God is historical and relative”; but the conflict of the series pushes the viewer towards that conclusion. Eisenstein sees this as the extreme point of yesterday’s idea of the Japanese ideogram: two pictures side by side write a concept.</p><p>Here we need to stop and think critically. The problem with intellectual montage is this: does the viewer really build the concept Eisenstein wants, or do they just see a series of strange images? The concept depends on a context and an ideology the viewer already shares. Moreover, this method makes the viewer not a free interpreter but someone steered towards a conclusion set by the director. The critique Bazin will make next week lands right here: montage replaces the ambiguity of reality with the director’s single meaning.</p>"
+    },
+    {
+      "baslik": "Example: the Odessa Steps, from inside a single frame",
+      "html": "<p>Watch the Odessa Steps sequence of <i>Bronenosets Potyomkin</i> (<i>Battleship Potemkin</i>, 1925) with today’s list in hand. The soldiers’ boots descend the steps in a rhythmic, regular line; the crowd flees in scattered, diagonal directions. This is graphic and tempo conflict inside a single frame: order and chaos in the same image. The camera often looks from high above or from the bottom of the steps, from unusual angles; the geometry of the steps emphasizes the machine-like movement of the soldiers. Towards the end of the sequence, the broken glasses and bloody eye of the old woman struck by a sabre suddenly arrive at a very close scale; this leap in scale creates a shock effect. And right after that the ship fires, and the stone lions “rise”. So within the same sequence you can see every step of today’s lesson, from intra-shot conflict to emotional dynamization.</p>"
+    },
+    {
+      "baslik": "Connections",
+      "html": "<p>Today’s catalogue of conflict lays the ground for the five methods of montage (metric, rhythmic, tonal, overtonal, intellectual) in “Methods of Montage”, which we will read tomorrow.</p>"
+    }
+  ],
+  "sorular": [
+    "Choose three of the types of intra-shot conflict Eisenstein lists and, for each, give an example of a frame from a film or series you know.",
+    "How does the stone lions sequence apply the “illusion of movement” model we saw yesterday? What makes this sequence “emotional”?",
+    "What is the strongest promise and the greatest weakness of intellectual cinema? Discuss in terms of the viewer’s freedom."
+  ],
+  "soru_baslik": "Today’s 3 questions",
+  "gozlem": "Choose a single frame from anything you watch today (a series, an ad, a social media video) and describe the conflict in it in one line: “Type of conflict: … (graphic / light / scale / tempo / angle) — What it creates: …”. Bonus: if you cannot find any conflict in the frame, think about why that image might have been built to be so “calm”.",
+  "terimler": [
+    {
+      "tr": "Çekim içi çatışma",
+      "en": "intra-shot conflict",
+      "tanim": "Elements such as line, volume, light or tempo standing against one another inside a single shot."
+    },
+    {
+      "tr": "Grafik çatışma",
+      "en": "graphic conflict",
+      "tanim": "The visual tension born from lines, directions and shapes in the frame running counter to one another."
+    },
+    {
+      "tr": "Optik bozulma",
+      "en": "optical distortion",
+      "tanim": "A lens, especially a wide-angle lens, changing the shape of an object and so giving it a new meaning."
+    },
+    {
+      "tr": "Duygusal dinamizasyon",
+      "en": "emotional dynamization",
+      "tanim": "Creating an emotional movement and leap in the viewer through the collision of motionless images (e.g. the stone lions)."
+    },
+    {
+      "tr": "Entelektüel sinema",
+      "en": "intellectual cinema",
+      "orijinal": "intellektualnoye kino (интеллектуальное кино, Rus.)",
+      "tanim": "A cinema in which an abstract concept is built in the viewer’s mind directly through the conflict of images."
+    },
+    {
+      "tr": "Karşı nokta",
+      "en": "counterpoint",
+      "tanim": "Sound or another element producing meaning by running along a line opposed to the image instead of imitating it."
+    }
+  ],
+  "filmler": [
+    {
+      "ad": "Bronenosets Potyomkin",
+      "yil": 1925,
+      "yonetmen": "Sergei Eisenstein",
+      "not": "Battleship Potemkin"
+    },
+    {
+      "ad": "Oktyabr",
+      "yil": 1928,
+      "yonetmen": "Sergei Eisenstein",
+      "not": "October"
+    }
+  ],
+  "yarin": "Tomorrow, with “Methods of Montage”, we will take Eisenstein’s five methods of montage apart one by one, from metric to intellectual."
+}
