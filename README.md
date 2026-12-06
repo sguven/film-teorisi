@@ -57,6 +57,8 @@ meaning is in the comments below.
 ```
 
 - `quiz[].dogru` is the index of the correct option and **starts at 0**.
+- No homework: lessons don't assign essays, analyses or projects. Practice is quiz-only (multiple choice,
+  true/false, fill-in-the-blank, matching, scene analysis, who-said-it), all as option questions.
 - `html`, `sorular`, `gozlem`, `tek_cumle` and `yarin` accept simple HTML (`<p> <b> <i> <ul> <ol> <li> <h3>`).
 - Fields that aren't defined are skipped. Terms and films are collected automatically into the
   glossary and film pages.
@@ -73,12 +75,13 @@ and other attributes are ignored by the converter, so the same file can be the e
   <p data-k="film">Haftanın filmi</p>                       <!-- optional -->
   <p data-k="tek_cumle">Bugünün tek cümlesi</p>
   <section data-k="bolum"><h3>Anlatım</h3><p>…</p></section>   <!-- one or more; h3 = section title -->
-  <section data-k="quiz"><h3>Test</h3><ol>                   <!-- quiz day -->
-    <li><p>Soru?</p><ol type="A"><li>…</li><li>…</li><li>…</li><li>…</li></ol></li></ol></section>
+  <section data-k="quiz"><h3>Test</h3><ol>                   <!-- quiz day; every question type uses options -->
+    <li><p>[Doğru/Yanlış] Soru?</p><ol type="A"><li>Doğru</li><li>Yanlış</li></ol></li>   <!-- 2–4 options -->
+    <li><p>[Eşleştirme] 1… 2… 3…<br>a… b… c…</p><ol type="A"><li>1-a, 2-c, 3-b</li><li>…</li><li>…</li><li>…</li></ol></li></ol></section>
   <section data-k="sorular"><h3>Bugünün 3 sorusu</h3><ol><li>…</li></ol></section>
-  <section data-k="ipuclari"><h3>İpuçları</h3><ul><li>…</li></ul></section>   <!-- optional -->
-  <section data-k="gozlem"><h3>Gözlem görevi</h3><p>…</p></section>
-  <section data-k="analiz"><h3>Analiz görevi</h3><p>…</p></section>         <!-- quiz day -->
+  <section data-k="ipuclari"><h3>Cevap ipuçları</h3><ol><li>…</li></ol></section>   <!-- short answers to sorular -->
+  <section data-k="gozlem"><h3>İzlerken dikkat et</h3><p>…</p></section>   <!-- one sentence, not a task -->
+  <!-- data-k="analiz" is legacy: no homework, essays or projects since Dec 2026 (old lessons still show it) -->
   <section data-k="terimler"><h3>Bugünün terimleri</h3><table>
     <tr><th>Türkçe</th><th>English</th><th>Tanım</th></tr>
     <tr><td data-orijinal="politique des auteurs">Yazar politikası</td><td><i>auteur policy</i></td><td>…</td></tr>
