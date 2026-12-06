@@ -1,26 +1,27 @@
 # Film Theory
 
-Daily lessons, quizzes and a glossary from a 52-week film theory reading program.
-The site is bilingual: **English** (shown by default to first-time visitors) and **Turkish**. The lessons are
-written in Turkish first, and each one gets an English twin.
+Daily lessons, quizzes and a glossary from a 52-week film theory reading program, in **Turkish only**.
+(Until December 2026 the site also had English translations; they were dropped to cut cost. They are in
+the git history if ever needed.)
 
-**Site:** https://sguven.github.io/film-teorisi/ (add `?lang=tr` or `?lang=en` to a link to open it in that language)
+**Site:** https://sguven.github.io/film-teorisi/ (old `?lang=en` links just open the Turkish page)
 
-A scheduled task (Claude) prepares each day's lesson, emails it, then adds it to `content/` (Turkish) and
-`content/en/` (English) as JSON, and `scripts/build.py` regenerates the site. Pages are plain HTML; GitHub Pages publishes from the
+A daily scheduled task (Claude) writes each lesson once as HTML following the "Lesson HTML" convention
+below, emails it and saves a copy to the project files. A weekly sync task turns those HTML files into
+`content/*.json` with `scripts/lesson_from_html.py` (no retyping), and `scripts/build.py` regenerates the site. Pages are plain HTML; GitHub Pages publishes from the
 root of the `main` branch.
 
 ## Layout
 
 | Path | What it is |
 |---|---|
-| `content/YYYY-MM-DD-hafta-XX-gun-Y.json` | Source content for each lesson in Turkish (`hafta` = week, `gun` = day) |
-| `content/en/<same file name>` | The English version of the same lesson (same keys, see below) |
-| `data/program.json`, `data/program.en.json` | Phase and week titles for the 52-week program (Turkish, English) |
+| `content/YYYY-MM-DD-hafta-XX-gun-Y.json` | Source content for each lesson (`hafta` = week, `gun` = day) |
+| `data/program.json` | Phase and week titles for the 52-week program |
 | `pdf/` | PDF versions of the lessons |
+| `scripts/lesson_from_html.py` | Converts a lesson HTML file (convention below) into `content/*.json` |
 | `scripts/build.py` | Builds the site (Python standard library only); the Contact section links are in `CONTACT_LINKS` |
 | `assets/` | Styles and a little JS (quizzes, glossary search) |
-| `index.html`, `dersler.html`, `program.html`, `sozluk.html`, `filmler.html`, `feed.xml`, `feed-en.xml`, `ders/` | Generated pages – don't edit by hand, `build.py` overwrites them (`arsiv.html` redirects to `dersler.html`) |
+| `index.html`, `dersler.html`, `program.html`, `sozluk.html`, `filmler.html`, `feed.xml`, `ders/` | Generated pages – don't edit by hand, `build.py` overwrites them (`arsiv.html` redirects to `dersler.html`) |
 
 Generated page names are Turkish because they are part of the site's public URLs:
 `dersler` = all lessons, `sozluk` = glossary, `filmler` = films, `ders/` = individual lessons.
@@ -60,25 +61,39 @@ meaning is in the comments below.
 - Fields that aren't defined are skipped. Terms and films are collected automatically into the
   glossary and film pages.
 
-## Languages
+## Lesson HTML (input for `lesson_from_html.py`)
 
-Every generated page contains both languages; a small script in `<head>` shows one of them:
-`?lang=en|tr` in the URL first, otherwise the visitor's saved choice (the EN/TR switch in the header,
-stored in `localStorage` as `ft-lang`), otherwise **English**. Links in the Turkish lesson emails add
-`?lang=tr`. If a lesson has no English file yet, the English view shows the Turkish lesson with a short note.
+The daily task writes the lesson once as HTML and marks the parts with `data-k` attributes; inline styles
+and other attributes are ignored by the converter, so the same file can be the email body.
 
-### English lesson files (`content/en/`)
+```html
+<article data-hafta="10" data-gun="1" data-tarih="2027-01-04" data-tur="ders">   <!-- tur: ders|film|sinav|tekrar -->
+  <h2 data-k="baslik">Hafta 10 · Gün 1: Konu</h2>          <!-- "Hafta X · Gün Y: " is stripped -->
+  <p data-k="okuma">Yazar, “Metin” (yıl)</p>               <!-- optional -->
+  <p data-k="film">Haftanın filmi</p>                       <!-- optional -->
+  <p data-k="tek_cumle">Bugünün tek cümlesi</p>
+  <section data-k="bolum"><h3>Anlatım</h3><p>…</p></section>   <!-- one or more; h3 = section title -->
+  <section data-k="quiz"><h3>Test</h3><ol>                   <!-- quiz day -->
+    <li><p>Soru?</p><ol type="A"><li>…</li><li>…</li><li>…</li><li>…</li></ol></li></ol></section>
+  <section data-k="sorular"><h3>Bugünün 3 sorusu</h3><ol><li>…</li></ol></section>
+  <section data-k="ipuclari"><h3>İpuçları</h3><ul><li>…</li></ul></section>   <!-- optional -->
+  <section data-k="gozlem"><h3>Gözlem görevi</h3><p>…</p></section>
+  <section data-k="analiz"><h3>Analiz görevi</h3><p>…</p></section>         <!-- quiz day -->
+  <section data-k="terimler"><h3>Bugünün terimleri</h3><table>
+    <tr><th>Türkçe</th><th>English</th><th>Tanım</th></tr>
+    <tr><td data-orijinal="politique des auteurs">Yazar politikası</td><td><i>auteur policy</i></td><td>…</td></tr>
+  </table></section>
+  <section data-k="filmler"><h3>Filmler</h3><ul>
+    <li data-ad="Bronenosets Potyomkin" data-yil="1925" data-yonetmen="Sergei Eisenstein" data-not="Potemkin Zırhlısı">…</li>
+  </ul></section>
+  <section data-k="yarin"><h3>Yarın</h3><p>…</p></section>
+  <section data-k="cevaplar"><h3>Cevap anahtarı</h3><ol>      <!-- one line per quiz question, same order -->
+    <li data-dogru="B">1-B. Kısa açıklama</li></ol></section>
+</article>
+```
 
-- Same file name, **same keys, same list lengths and order** as the Turkish file. Don't add or drop keys.
-- Don't change: `hafta`, `gun`, `tarih`, `tur`, `pdf`, every `quiz[].dogru`, `filmler[].ad`, `filmler[].yil`,
-  `filmler[].yonetmen`, `terimler[].tr`. Keep `terimler[].en` / `orijinal` (fix only if clearly wrong).
-- Translate every other text value (titles, section headings, HTML, questions, quiz options and explanations,
-  `tanim`, `okuma`, `film`, `yarin`...) into natural, publishable English — the full lesson, not a summary.
-  Keep the HTML tags. Where the Turkish says "Türkçe terim (*English term*)", just use the English term; keep
-  original-language terms (French, Russian, ...) in italics. Self-references like "write in this project" become
-  reader-neutral ("write down your thoughts"); no mentions of email, PDF, Claude or Drive.
-- Valid UTF-8 JSON; use “ ” and ’ inside text, never a raw `"`.
-- Check: the structure of both files must match key for key (see `scripts/check_en.py`).
+`python3 scripts/lesson_from_html.py <file.html> --write` saves `content/<tarih>-hafta-XX-gun-Y.json`
+(skips if that week/day already exists) and exits with an error if a required part is missing.
 
 ## Publishing (conflict-free)
 

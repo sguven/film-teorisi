@@ -1,20 +1,17 @@
 #!/usr/bin/env python3
-"""Builds the bilingual (English / Turkish) Film Teorisi site from content/*.json.
+"""Builds the Film Teorisi site (Turkish only) from content/*.json.
 
 Usage (from the repo root):  python3 scripts/build.py
 
-Turkish lessons:  content/<date>-hafta-XX-gun-Y.json
-English twins:    content/en/<same file name>   (optional; if missing, the English
-                  view shows the Turkish lesson with a short note)
-Program:          data/program.json (Turkish), data/program.en.json (English, optional)
+Lessons:  content/<date>-hafta-XX-gun-Y.json
+Program:  data/program.json
 
-Every generated page contains both languages. A small script in <head> picks the
-language: ?lang=en|tr in the URL, otherwise the visitor's saved choice, otherwise
-English. The EN/TR switch in the header saves the choice (localStorage).
+The site used to be bilingual; since December 2026 lessons are no longer translated
+and only Turkish is built. The English strings (S["en"]) are kept but unused; old
+?lang=en links simply open the Turkish page.
 
 Generates: index.html, dersler.html, program.html, sozluk.html, filmler.html,
-arsiv.html (redirects to dersler.html), feed.xml (Turkish), feed-en.xml (English)
-and ders/<slug>.html. See README.md for the lesson content format.
+arsiv.html (redirects to dersler.html), feed.xml and ders/<slug>.html. See README.md for the lesson content format.
 """
 import datetime as dt
 import html
@@ -33,7 +30,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE_URL = "https://sguven.github.io/film-teorisi/"
 START = dt.date(2026, 10, 5)  # Monday of Week 1 (shifted); Week n = START + 7(n-1)
 TOTAL_WEEKS = 52
-LANGS = ("en", "tr")  # first one is the default for new visitors
+LANGS = ("tr",)  # Turkish only (English translations dropped in December 2026)
 
 MONTHS = {
     "tr": ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos",
@@ -236,7 +233,6 @@ def check_quiz(name, L):
 
 def load_lessons():
     lessons = []
-    en_dir = ROOT / "content" / "en"
     for p in sorted((ROOT / "content").glob("*.json")):
         try:
             L = json.loads(p.read_text(encoding="utf-8"))
@@ -251,20 +247,7 @@ def load_lessons():
         L["_date"] = dt.date.fromisoformat(L["tarih"])
         L["_slug"] = slug(L)
         L["_en"] = None
-        ep = en_dir / p.name
-        if ep.exists():
-            try:
-                E = json.loads(ep.read_text(encoding="utf-8"))
-            except json.JSONDecodeError as e:
-                sys.exit(f"HATA: en/{p.name} geçerli JSON değil: {e}")
-            if not E.get("baslik"):
-                sys.exit(f"HATA: en/{p.name} içinde 'baslik' alanı eksik")
-            check_quiz("en/" + p.name, E)
-            L["_en"] = E
         lessons.append(L)
-    for ep in sorted(en_dir.glob("*.json")) if en_dir.exists() else []:
-        if not (ROOT / "content" / ep.name).exists():
-            print(f"UYARI: en/{ep.name} için Türkçe ders dosyası yok; atlandı.")
     lessons.sort(key=sort_key)
     seen = set()
     for i, L in enumerate(lessons):
@@ -277,13 +260,12 @@ def load_lessons():
 
 def load_program():
     out = {}
-    for lang, name in (("tr", "program.json"), ("en", "program.en.json")):
+    for lang, name in (("tr", "program.json"),):
         p = ROOT / "data" / name
         out[lang] = json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
     if out["tr"] is None:
         out["tr"] = []
-    if out["en"] is None:
-        out["en"] = out["tr"]
+    out["en"] = out["tr"]
     return out
 
 
@@ -297,10 +279,6 @@ def week_info(program, week):
 
 
 # ---------------------------------------------------------------- template
-HEAD_SCRIPT = """<script>(function(){var d=document.documentElement,l=null;try{var q=new URLSearchParams(location.search).get("lang");if(q==="en"||q==="tr"){l=q;localStorage.setItem("ft-lang",q)}else{l=localStorage.getItem("ft-lang")}}catch(e){}if(l!=="en"&&l!=="tr")l="en";d.setAttribute("data-lang",l);d.lang=l;var t=d.getAttribute("data-title-"+l);if(t)document.title=t})();</script>
-<style>html[data-lang="en"] .l-tr,html[data-lang="tr"] .l-en{display:none!important}</style>"""
-
-
 def both(fn):
     """Renders fn(lang) once per language into .l-en / .l-tr wrappers."""
     return "".join(f'<div class="l-{lg}" lang="{lg}">{fn(lg)}</div>' for lg in LANGS)
@@ -328,18 +306,15 @@ def page(titles, bodies, active, depth=0, descs=None, wide=False):
     desc = {lg: esc(descs.get(lg) or S[lg]["site_desc"]) for lg in LANGS}
     dl = LANGS[0]
     w = "wrap-wide" if wide else "wrap"
-    lang_btns = "".join(f'<button type="button" data-set-lang="{lg}" lang="{lg}" '
-                        f'aria-label="{"English" if lg == "en" else "Türkçe"}">{lg.upper()}</button>' for lg in LANGS)
     main = "".join(f'<div class="l-{lg}" lang="{lg}">{bodies[lg]}</div>' for lg in LANGS)
     contact_links = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{inline(n) if isinstance(n, dict) else esc(n)}</a></li>'
                             for n, u in CONTACT_LINKS)
     return f"""<!doctype html>
-<html lang="{dl}" data-lang="{dl}" data-title-en="{esc(full['en'])}" data-title-tr="{esc(full['tr'])}">
+<html lang="{dl}" data-lang="{dl}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full[dl])}</title>
-{HEAD_SCRIPT}
 <meta name="description" content="{desc[dl]}">
 <meta name="theme-color" content="#FAF8F4">
 <meta property="og:title" content="{esc(full[dl])}">
@@ -349,7 +324,6 @@ def page(titles, bodies, active, depth=0, descs=None, wide=False):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{up}assets/style.css">
-<link rel="alternate" type="application/rss+xml" title="Film Theory (English)" href="{up}feed-en.xml">
 <link rel="alternate" type="application/rss+xml" title="Film Teorisi (Türkçe)" href="{up}feed.xml">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232F5D73'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' text-anchor='middle' fill='%23FAF8F4'%3EFT%3C/text%3E%3C/svg%3E">
 </head>
@@ -358,7 +332,6 @@ def page(titles, bodies, active, depth=0, descs=None, wide=False):
 <header class="site-head"><div class="wrap-wide">
 <a class="brand" href="{up}index.html">{inline({lg: S[lg]["site"] for lg in LANGS})}</a>
 <nav class="nav" aria-label="Site">{nav_html}</nav>
-<div class="lang-switch" role="group" aria-label="Language / Dil">{lang_btns}</div>
 </div></header>
 <main id="icerik"><div class="{w}">
 {main}
@@ -370,7 +343,7 @@ def page(titles, bodies, active, depth=0, descs=None, wide=False):
 </div></section>
 <footer class="site-foot"><div class="wrap-wide">
 {inline({lg: S[lg]["foot"] for lg in LANGS})}
-<span class="l-en" lang="en"><a href="{up}feed-en.xml">{S["en"]["rss"]}</a></span><span class="l-tr" lang="tr"><a href="{up}feed.xml">{S["tr"]["rss"]}</a></span>
+<a href="{up}feed.xml">{S["tr"]["rss"]}</a>
 </div></footer>
 <script src="{up}assets/site.js" defer></script>
 </body>
@@ -734,11 +707,10 @@ def main():
     (ROOT / "sozluk.html").write_text(glossary_html, encoding="utf-8")
     (ROOT / "filmler.html").write_text(films_html, encoding="utf-8")
     (ROOT / "feed.xml").write_text(feed(lessons, "tr"), encoding="utf-8")
-    (ROOT / "feed-en.xml").write_text(feed(lessons, "en"), encoding="utf-8")
-    missing = [L["_slug"] for L in lessons if not L.get("_en")]
-    if missing:
-        print(f"UYARI: İngilizce çevirisi olmayan {len(missing)} ders: {', '.join(missing)}")
-    print(f"Tamam: {len(lessons)} ders ({total - len(missing)} İngilizce), {n_terms} terim, {n_films} film.")
+    fe = ROOT / "feed-en.xml"
+    if fe.exists():
+        fe.unlink()
+    print(f"Tamam: {len(lessons)} ders, {n_terms} terim, {n_films} film.")
 
 
 if __name__ == "__main__":
