@@ -1,0 +1,213 @@
+{
+ "hafta": 9,
+ "gun": 7,
+ "tarih": "2026-12-06",
+ "tur": "sinav",
+ "baslik": "Sınav günü — Sovyet montaj II: Eisenstein",
+ "tek_cumle": "Bugün sınav günü. Bu hafta Eisenstein’ın 1929’da yazdığı üç metni okudun: ideogram yazısı, montaja diyalektik yaklaşım ve montaj yöntemleri. Önce kısa bir toparlama yapalım, sonra test, kısa cevaplı sorular ve analiz görevi geliyor.",
+ "bolumler": [
+  {
+   "baslik": "Kısa tekrar",
+   "html": "<p><b>İdeogram ve montaj.</b> Eisenstein, Japon ve Çin yazısındaki birleşik işaretlerden yola çıkar: “göz” ile “su” işareti yan yana gelince “ağlamak”, “ağız” ile “kuş” yan yana gelince “şarkı söylemek” anlamı doğar. İki çizilebilir şeyin birleşmesinden çizilemeyen bir kavram çıkar. Ona göre montaj da tam olarak budur: iki planın toplamı değil, çarpımı. Plan (<i>shot</i>) bir yapı taşı değil, bir montaj hücresidir (<i>montage cell</i>).</p><p><b>Çarpışma ve bağlantı.</b> Geçen hafta Pudovkin’in planları tuğla gibi üst üste dizip anlamı adım adım kurduğu bağlantı (<i>linkage</i>) anlayışını gördük. Eisenstein buna karşı çıkar: anlam, planlar birbirine eklendiğinde değil, birbirine çarptığında doğar. Bu çarpışma (<i>collision; Rus. stolknovenie</i>) fikri Hegel-Marx diyalektiğinden gelir: tez ile antitezin çatışmasından yeni bir nitelik, yani sentez çıkar. Seyirci bu sentezi kendi zihninde kurmak zorundadır; Eisenstein için sinemanın siyasal gücü de buradadır.</p><p><b>Kadraj içi çatışma.</b> Çatışma yalnızca iki plan arasında değil, tek bir planın içinde de vardır: grafik yönler, ölçek, hacim, ışık-karanlık, hareket yönü ve tempo çatışmaları. Montaj, kadrajın içinde zaten olan gerilimin plandan plana taşınmasıdır.</p><p><b>Beş montaj yöntemi.</b> “Methods of Montage” yazısında Eisenstein montajı basitten karmaşığa beş düzeyde sınıflar:</p><ol><li><b>Metrik montaj (<i>metric montage</i>):</b> Planların içeriğine bakılmaksızın yalnızca mutlak uzunluklarına göre kesmek; müzikteki ölçü gibi. Planlar kısaldıkça tempo ve gerilim artar.</li><li><b>Ritmik montaj (<i>rhythmic montage</i>):</b> Plan uzunluğu kadrajın içindeki hareketle birlikte belirlenir. Kesme ritmi ile görüntüdeki hareketin ritmi birbirini destekleyebilir ya da birbirine karşı çalışabilir.</li><li><b>Tonal montaj (<i>tonal montage</i>):</b> Planlar baskın duygusal “tonlarına” göre birleştirilir: ışığın yumuşaklığı, biçimlerin keskinliği, hareketin titreşimi. Eisenstein’ın örneği, <i>Potemkin</i>’de Vakulinçuk’un ölümünden sonraki sisli liman sekansıdır.</li><li><b>Üst-tonal montaj (<i>overtonal montage</i>):</b> Metrik, ritmik ve tonal etkilerin hepsinin, ikincil çağrışımlarıyla birlikte, toplam bir “akor” olarak düşünülmesi. Tek bir baskın uyarıcıya değil, uyarıcıların bütün kompleksine göre kurgu.</li><li><b>Entelektüel montaj (<i>intellectual montage</i>):</b> Planların çarpışmasından soyut bir kavramın doğması. <i>Oktyabr</i>’daki “tanrılar” sekansı, İsa ikonasından ilkel putlara uzanan dizisiyle “Tanrı” fikrini görsel bir akıl yürütmeyle çözer; Kerenski’nin mekanik tavus kuşuyla yan yana getirilmesi de kibri bir kavram olarak kurar.</li></ol><p><b>Filmler.</b> <i>Bronenosets Potyomkin</i> (1925) Odessa merdivenleri: inen askerlerin çizmeleri, kaçışan kalabalık, sallanan bebek arabası ve gözü vurulan kadın; ayrıca uyuyan, uyanan ve ayağa kalkan üç taş aslan çekimi. <i>The Godfather</i> (1972) vaftiz sekansı: Michael’ın vaftiz ayininde “Şeytanı reddediyor musun?” sorusuna verdiği cevaplar, emriyle işlenen cinayetlerle paralel kurgulanır; iki dizinin çarpışmasından “ikiyüzlülük” ve “ruhun satılması” kavramı doğar. Bu, Eisenstein’ın entelektüel montajının Hollywood’a uyarlanmış, daha ölçülü bir hali olarak okunabilir.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "soru": "Eisenstein’a göre “göz” ve “su” işaretlerinin birleşip “ağlamak” anlamını vermesi montaj için neyi gösterir?",
+   "secenekler": [
+    "Montaj, planları zaman sırasına koymaktır.",
+    "İki planın birleşimi, ayrı ayrı içermedikleri yeni bir kavram üretir.",
+    "Sinema yazıya göre daha ilkel bir dildir.",
+    "Her plan tek başına tam bir anlam taşır."
+   ],
+   "dogru": 1,
+   "aciklama": "İdeogramda iki çizilebilir işaret çizilemeyen bir kavramı üretir; Eisenstein montajı bu modelle düşünür."
+  },
+  {
+   "soru": "Eisenstein ile Pudovkin arasındaki temel fark hangisidir?",
+   "secenekler": [
+    "Eisenstein montajı reddeder, Pudovkin savunur.",
+    "Pudovkin çarpışmayı, Eisenstein bağlantıyı savunur.",
+    "Pudovkin planları zincir gibi ekler; Eisenstein anlamı planların çatışmasından çıkarır.",
+    "İkisi de uzun planı montaja tercih eder."
+   ],
+   "dogru": 2,
+   "aciklama": "Pudovkin için planlar tuğla gibi eklenir; Eisenstein için anlam planların çatışmasından doğar."
+  },
+  {
+   "soru": "Eisenstein’ın montaj kuramının felsefi kaynağı hangisidir?",
+   "secenekler": [
+    "Kant estetiği",
+    "Hegel-Marx diyalektiği",
+    "Fenomenoloji",
+    "Freudcu psikanaliz"
+   ],
+   "dogru": 1,
+   "aciklama": "Tez ile antitezin çatışmasından sentez çıkması, Eisenstein’ın çarpışma fikrinin temelidir."
+  },
+  {
+   "soru": "Planların içeriğine bakılmadan yalnızca uzunluklarına göre kesildiği montaj yöntemi hangisidir?",
+   "secenekler": [
+    "Tonal",
+    "Ritmik",
+    "Metrik",
+    "Entelektüel"
+   ],
+   "dogru": 2,
+   "aciklama": "Metrik montaj yalnızca plan uzunluklarına, müzikteki ölçü gibi, dayanır."
+  },
+  {
+   "soru": "Odessa merdivenlerinde askerlerin inen adımlarının ritmi ile kesme ritminin bilinçli olarak çakıştırılıp bozulması, Eisenstein’ın hangi yöntemine örnektir?",
+   "secenekler": [
+    "Ritmik montaj",
+    "Metrik montaj",
+    "Üst-tonal montaj",
+    "Atraksiyonlar montajı"
+   ],
+   "dogru": 0,
+   "aciklama": "Ritmik montajda kesme, kadraj içindeki hareketin ritmiyle birlikte düşünülür; Eisenstein Odessa merdivenlerini bu yöntemin örneği olarak verir."
+  },
+  {
+   "soru": "<i>Potemkin</i>’deki sisli liman sekansı, Eisenstein’ın kendi örneğiyle hangi yönteme aittir?",
+   "secenekler": [
+    "Metrik",
+    "Tonal",
+    "Entelektüel",
+    "Ritmik"
+   ],
+   "dogru": 1,
+   "aciklama": "Sis sekansında kurgu, ışığın ve biçimlerin yarattığı yas tonuna göre kurulur."
+  },
+  {
+   "soru": "<i>Oktyabr</i>’daki “tanrılar” sekansının amacı nedir?",
+   "secenekler": [
+    "Dini törenlerin güzelliğini göstermek",
+    "Seyirciyi gerilimle koltuğa çivilemek",
+    "İkonlar dizisi üzerinden “Tanrı” kavramını görsel bir akıl yürütmeyle sorgulamak",
+    "Kerenski’nin hayatını kronolojik anlatmak"
+   ],
+   "dogru": 2,
+   "aciklama": "İkonların dizilişinden soyut bir kavram, yani Tanrı fikrinin sorgulanması doğar; entelektüel montajın tipik örneğidir."
+  },
+  {
+   "soru": "Tüm uyarıcıların ve ikincil çağrışımların toplam etkisini hesaba katan montaj yöntemi hangisidir?",
+   "secenekler": [
+    "Üst-tonal",
+    "Metrik",
+    "Ritmik",
+    "Tonal"
+   ],
+   "dogru": 0,
+   "aciklama": "Üst-tonal montaj, tek bir baskın tona değil, tüm uyarıcıların toplam “akoruna” bakar."
+  },
+  {
+   "soru": "Eisenstein’ın “kadraj içi çatışma” fikrine göre aşağıdakilerden hangisi doğrudur?",
+   "secenekler": [
+    "Çatışma yalnızca iki plan arasında olur.",
+    "Tek bir planın içinde de grafik, ölçek, ışık ve hareket çatışmaları bulunur; montaj bunu planlar arasına taşır.",
+    "Kadraj içi çatışma, gerçekçi sinemanın ilkesidir.",
+    "Kadraj sabit ve dengeli olmalıdır."
+   ],
+   "dogru": 1,
+   "aciklama": "Eisenstein’a göre çatışma tek planın içinde başlar; montaj bu gerilimi plandan plana taşır."
+  },
+  {
+   "soru": "<i>The Godfather</i>’daki vaftiz sekansı Eisenstein’ın kavramlarıyla en iyi nasıl okunur?",
+   "secenekler": [
+    "Metrik montaj; planlar eşit uzunluktadır.",
+    "Kuleshov etkisinin saf örneği; tek bir yüz farklı anlamlar kazanır.",
+    "Entelektüel montaja yakın bir paralel kurgu; ayin ile cinayetlerin çarpışmasından ikiyüzlülük kavramı doğar.",
+    "Kesintisiz uzun plan; montaj hiç kullanılmaz."
+   ],
+   "dogru": 2,
+   "aciklama": "İki dizinin çarpışmasından görüntüde olmayan bir kavram doğar; bu, entelektüel montajın ölçülü bir uyarlamasıdır."
+  }
+ ],
+ "soru_baslik": "Kısa cevaplı sorular",
+ "sorular": [
+  "Eisenstein’ın “çarpışma”sı ile Pudovkin’in “bağlantı”sı nasıl ayrılır?",
+  "Beş montaj yöntemini say.",
+  "Entelektüel montaja bir örnek ver."
+ ],
+ "ipuclari": [
+  "Bağlantıda anlam eklenerek birikir, çarpışmada iki planın çatışmasından yeni bir nitelik doğar.",
+  "Metrik, ritmik, tonal, üst-tonal, entelektüel.",
+  "<i>Oktyabr</i>’daki “tanrılar” sekansı veya Kerenski ile tavus kuşu; modern örnek olarak <i>The Godfather</i>’ın vaftiz sekansı."
+ ],
+ "analiz": "<p>Odessa merdivenleri sekansını beş montaj yöntemiyle çözümle. Her yöntem için sekanstan somut bir an seç (hangi planlar, hangi sırayla) ve o anda kurgunun ne yaptığını iki üç cümleyle açıkla. Son paragrafta şu soruyu cevapla: Bu sekans seyirciyi duygusal olarak mı sarsıyor, yoksa bir fikre mi götürüyor? Eisenstein için bu ikisi ayrı mı?</p><p><b>Cevaplarını bu projede yaz, değerlendireyim.</b></p>",
+ "terimler": [
+  {
+   "tr": "Montaj hücresi",
+   "en": "montage cell",
+   "tanim": "Planı tek başına anlam taşıyan bir tuğla değil, çatışmaya hazır bir birim olarak görmek."
+  },
+  {
+   "tr": "Çarpışma",
+   "en": "collision",
+   "orijinal": "stolknovenie",
+   "tanim": "Anlamın iki planın çatışmasından doğması; diyalektik sentez."
+  },
+  {
+   "tr": "Bağlantı",
+   "en": "linkage",
+   "tanim": "Pudovkin’in planları zincir gibi birbirine ekleyen kurgu anlayışı."
+  },
+  {
+   "tr": "İdeogram",
+   "en": "ideogram",
+   "tanim": "İki işaretin birleşip yeni bir kavram oluşturduğu yazı birimi; Eisenstein’ın montaj modeli."
+  },
+  {
+   "tr": "Metrik montaj",
+   "en": "metric montage",
+   "tanim": "Yalnızca plan uzunluğuna göre kesme."
+  },
+  {
+   "tr": "Ritmik montaj",
+   "en": "rhythmic montage",
+   "tanim": "Plan uzunluğu ile kadraj içi hareketin birlikte belirlediği kesme."
+  },
+  {
+   "tr": "Tonal montaj",
+   "en": "tonal montage",
+   "tanim": "Planların baskın duygusal tonuna göre kurgu."
+  },
+  {
+   "tr": "Üst-tonal montaj",
+   "en": "overtonal montage",
+   "tanim": "Tüm uyarıcıların ve ikincil çağrışımların toplam etkisine göre kurgu."
+  },
+  {
+   "tr": "Entelektüel montaj",
+   "en": "intellectual montage",
+   "tanim": "Planların çarpışmasından soyut bir kavram üretmek."
+  },
+  {
+   "tr": "Atraksiyonlar montajı",
+   "en": "montage of attractions",
+   "orijinal": "montazh attraktsionov",
+   "tanim": "Eisenstein’ın 1923 tarihli erken fikri: seyirciyi sarsan etkili anların birleştirilmesi."
+  }
+ ],
+ "filmler": [
+  {
+   "ad": "Bronenosets Potyomkin",
+   "yil": 1925,
+   "yonetmen": "Sergei Eisenstein",
+   "not": "Odessa merdivenleri; sisli liman sekansı; üç taş aslan"
+  },
+  {
+   "ad": "Oktyabr",
+   "yil": 1928,
+   "yonetmen": "Sergei Eisenstein",
+   "not": "“Tanrılar” sekansı; Kerenski ve mekanik tavus kuşu"
+  },
+  {
+   "ad": "The Godfather",
+   "yil": 1972,
+   "yonetmen": "Francis Ford Coppola",
+   "not": "Vaftiz sekansı"
+  }
+ ],
+ "yarin": "Aralık sonuna kadar ders yok; 2–3 günde bir tekrar quizi gelecek, dersler 4 Ocak’ta Hafta 10 ile devam ediyor."
+}

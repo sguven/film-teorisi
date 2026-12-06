@@ -1,0 +1,213 @@
+{
+ "hafta": 9,
+ "gun": 7,
+ "tarih": "2026-12-06",
+ "tur": "sinav",
+ "baslik": "Quiz day — Soviet montage II: Eisenstein",
+ "tek_cumle": "Today is quiz day. This week you read three texts Eisenstein wrote in 1929: on ideographic writing, on a dialectic approach to montage, and on the methods of montage. First a short recap, then the test, the short-answer questions and the analysis task.",
+ "bolumler": [
+  {
+   "baslik": "Short recap",
+   "html": "<p><b>Ideogram and montage.</b> Eisenstein starts from the compound signs of Japanese and Chinese writing: put the sign for “eye” next to the sign for “water” and you get “to weep”; put “mouth” next to “bird” and you get “to sing.” Out of two things that can be drawn comes a concept that cannot be drawn. For him, that is exactly what montage is: not the sum of two shots but their product. The shot is not a building block but a <i>montage cell</i>.</p><p><b>Collision and linkage.</b> Last week we saw Pudovkin’s idea of <i>linkage</i>, in which shots are laid on top of one another like bricks and meaning is built step by step. Eisenstein rejects this: meaning is born not when shots are added to each other but when they collide. This idea of <i>collision</i> (Russian <i>stolknovenie</i>) comes from Hegelian-Marxist dialectics: from the conflict of thesis and antithesis a new quality, the synthesis, emerges. Viewers have to build this synthesis in their own minds, and for Eisenstein that is where cinema’s political power lies.</p><p><b>Conflict within the frame.</b> Conflict exists not only between two shots but also inside a single shot: conflicts of graphic direction, scale, volume, light and dark, direction of movement and tempo. Montage carries the tension already present inside the frame from shot to shot.</p><p><b>Five methods of montage.</b> In “Methods of Montage,” Eisenstein classifies montage on five levels, from simple to complex:</p><ol><li><b>Metric montage:</b> cutting purely by the absolute length of the shots, regardless of their content, like the meter in music. As shots get shorter, tempo and tension rise.</li><li><b>Rhythmic montage:</b> shot length is determined together with the movement inside the frame. The rhythm of the cutting and the rhythm of the movement in the image can support each other or work against each other.</li><li><b>Tonal montage:</b> shots are joined according to their dominant emotional “tone”: the softness of the light, the sharpness of the shapes, the vibration of the movement. Eisenstein’s example is the misty harbor sequence after Vakulinchuk’s death in <i>Potemkin</i>.</li><li><b>Overtonal montage:</b> thinking of all the metric, rhythmic and tonal effects, together with their secondary associations, as one overall “chord.” Editing guided not by a single dominant stimulus but by the whole complex of stimuli.</li><li><b>Intellectual montage:</b> an abstract concept born from the collision of shots. The “gods” sequence in <i>Oktyabr</i>, running from an icon of Christ to primitive idols, takes the idea of “God” apart through visual reasoning; setting Kerensky beside a mechanical peacock likewise builds vanity as a concept.</li></ol><p><b>Films.</b> The Odessa Steps in <i>Bronenosets Potyomkin</i> (1925): the boots of the descending soldiers, the fleeing crowd, the rolling baby carriage and the woman shot in the eye; and also the three shots of stone lions, one asleep, one waking, one rising. The baptism sequence in <i>The Godfather</i> (1972): Michael’s answers at the christening to the question “Do you renounce Satan?” are crosscut with the murders carried out on his orders; from the collision of the two series the concepts of “hypocrisy” and “selling one’s soul” emerge. It can be read as a more restrained, Hollywood adaptation of Eisenstein’s intellectual montage.</p>"
+  }
+ ],
+ "quiz": [
+  {
+   "soru": "For Eisenstein, what does the combination of the signs for “eye” and “water” into “to weep” show about montage?",
+   "secenekler": [
+    "Montage means putting shots in chronological order.",
+    "The combination of two shots produces a new concept that neither contains on its own.",
+    "Cinema is a more primitive language than writing.",
+    "Every shot carries a complete meaning on its own."
+   ],
+   "dogru": 1,
+   "aciklama": "In the ideogram, two signs that can be drawn produce a concept that cannot be drawn; Eisenstein thinks of montage on this model."
+  },
+  {
+   "soru": "What is the basic difference between Eisenstein and Pudovkin?",
+   "secenekler": [
+    "Eisenstein rejects montage; Pudovkin defends it.",
+    "Pudovkin defends collision; Eisenstein defends linkage.",
+    "Pudovkin joins shots like links in a chain; Eisenstein draws meaning from the conflict of shots.",
+    "Both prefer the long take to montage."
+   ],
+   "dogru": 2,
+   "aciklama": "For Pudovkin, shots are added like bricks; for Eisenstein, meaning is born from the conflict of shots."
+  },
+  {
+   "soru": "What is the philosophical source of Eisenstein’s theory of montage?",
+   "secenekler": [
+    "Kantian aesthetics",
+    "Hegelian-Marxist dialectics",
+    "Phenomenology",
+    "Freudian psychoanalysis"
+   ],
+   "dogru": 1,
+   "aciklama": "A synthesis emerging from the conflict of thesis and antithesis is the basis of Eisenstein’s idea of collision."
+  },
+  {
+   "soru": "Which method of montage cuts shots purely by their length, without regard to their content?",
+   "secenekler": [
+    "Tonal",
+    "Rhythmic",
+    "Metric",
+    "Intellectual"
+   ],
+   "dogru": 2,
+   "aciklama": "Metric montage relies only on shot lengths, like the meter in music."
+  },
+  {
+   "soru": "On the Odessa Steps, the rhythm of the soldiers’ descending steps and the rhythm of the cutting are deliberately matched and then broken. Which of Eisenstein’s methods is this an example of?",
+   "secenekler": [
+    "Rhythmic montage",
+    "Metric montage",
+    "Overtonal montage",
+    "Montage of attractions"
+   ],
+   "dogru": 0,
+   "aciklama": "In rhythmic montage the cut is conceived together with the rhythm of movement inside the frame; Eisenstein gives the Odessa Steps as his example of this method."
+  },
+  {
+   "soru": "By Eisenstein’s own example, which method does the misty harbor sequence in <i>Potemkin</i> belong to?",
+   "secenekler": [
+    "Metric",
+    "Tonal",
+    "Intellectual",
+    "Rhythmic"
+   ],
+   "dogru": 1,
+   "aciklama": "In the mist sequence, the editing is built on the mournful tone created by light and shape."
+  },
+  {
+   "soru": "What is the purpose of the “gods” sequence in <i>Oktyabr</i>?",
+   "secenekler": [
+    "To show the beauty of religious ceremonies",
+    "To pin the viewer to the seat with suspense",
+    "To question the concept of “God” through a series of icons, by visual reasoning",
+    "To tell Kerensky’s life chronologically"
+   ],
+   "dogru": 2,
+   "aciklama": "From the sequence of icons an abstract concept emerges, the questioning of the idea of God; a typical example of intellectual montage."
+  },
+  {
+   "soru": "Which method of montage takes into account the total effect of all stimuli and their secondary associations?",
+   "secenekler": [
+    "Overtonal",
+    "Metric",
+    "Rhythmic",
+    "Tonal"
+   ],
+   "dogru": 0,
+   "aciklama": "Overtonal montage looks not at a single dominant tone but at the overall “chord” of all stimuli."
+  },
+  {
+   "soru": "According to Eisenstein’s idea of “conflict within the frame,” which of the following is true?",
+   "secenekler": [
+    "Conflict only occurs between two shots.",
+    "A single shot also contains conflicts of graphics, scale, light and movement; montage carries them between shots.",
+    "Conflict within the frame is the principle of realist cinema.",
+    "The frame should be fixed and balanced."
+   ],
+   "dogru": 1,
+   "aciklama": "For Eisenstein, conflict begins inside a single shot; montage carries that tension from shot to shot."
+  },
+  {
+   "soru": "How is the baptism sequence in <i>The Godfather</i> best read in Eisenstein’s terms?",
+   "secenekler": [
+    "Metric montage; the shots are of equal length.",
+    "A pure example of the Kuleshov effect; a single face takes on different meanings.",
+    "Crosscutting close to intellectual montage; the collision of the rite and the murders produces the concept of hypocrisy.",
+    "An unbroken long take; no montage at all."
+   ],
+   "dogru": 2,
+   "aciklama": "From the collision of two series a concept that is not in the image emerges; this is a restrained adaptation of intellectual montage."
+  }
+ ],
+ "soru_baslik": "Short-answer questions",
+ "sorular": [
+  "How does Eisenstein’s “collision” differ from Pudovkin’s “linkage”?",
+  "Name the five methods of montage.",
+  "Give an example of intellectual montage."
+ ],
+ "ipuclari": [
+  "In linkage, meaning accumulates by addition; in collision, a new quality is born from the conflict of two shots.",
+  "Metric, rhythmic, tonal, overtonal, intellectual.",
+  "The “gods” sequence in <i>Oktyabr</i>, or Kerensky and the peacock; as a modern example, the baptism sequence in <i>The Godfather</i>."
+ ],
+ "analiz": "<p>Analyze the Odessa Steps sequence using the five methods of montage. For each method, pick a concrete moment from the sequence (which shots, in what order) and explain in two or three sentences what the editing does at that moment. In your final paragraph, answer this question: does the sequence shake viewers emotionally, or does it lead them to an idea? For Eisenstein, are these two separate?</p><p><b>Write down your answers and review them.</b></p>",
+ "terimler": [
+  {
+   "tr": "Montaj hücresi",
+   "en": "montage cell",
+   "tanim": "Seeing the shot not as a brick that carries meaning on its own but as a unit ready for conflict."
+  },
+  {
+   "tr": "Çarpışma",
+   "en": "collision",
+   "orijinal": "stolknovenie",
+   "tanim": "Meaning born from the conflict of two shots; dialectical synthesis."
+  },
+  {
+   "tr": "Bağlantı",
+   "en": "linkage",
+   "tanim": "Pudovkin’s conception of editing, which joins shots to each other like links in a chain."
+  },
+  {
+   "tr": "İdeogram",
+   "en": "ideogram",
+   "tanim": "A unit of writing in which two signs combine to form a new concept; Eisenstein’s model for montage."
+  },
+  {
+   "tr": "Metrik montaj",
+   "en": "metric montage",
+   "tanim": "Cutting by shot length alone."
+  },
+  {
+   "tr": "Ritmik montaj",
+   "en": "rhythmic montage",
+   "tanim": "Cutting determined jointly by shot length and movement within the frame."
+  },
+  {
+   "tr": "Tonal montaj",
+   "en": "tonal montage",
+   "tanim": "Editing according to the dominant emotional tone of the shots."
+  },
+  {
+   "tr": "Üst-tonal montaj",
+   "en": "overtonal montage",
+   "tanim": "Editing according to the total effect of all stimuli and their secondary associations."
+  },
+  {
+   "tr": "Entelektüel montaj",
+   "en": "intellectual montage",
+   "tanim": "Producing an abstract concept from the collision of shots."
+  },
+  {
+   "tr": "Atraksiyonlar montajı",
+   "en": "montage of attractions",
+   "orijinal": "montazh attraktsionov",
+   "tanim": "Eisenstein’s early idea from 1923: joining together powerful moments that jolt the audience."
+  }
+ ],
+ "filmler": [
+  {
+   "ad": "Bronenosets Potyomkin",
+   "yil": 1925,
+   "yonetmen": "Sergei Eisenstein",
+   "not": "The Odessa Steps; the misty harbor sequence; the three stone lions"
+  },
+  {
+   "ad": "Oktyabr",
+   "yil": 1928,
+   "yonetmen": "Sergei Eisenstein",
+   "not": "The “gods” sequence; Kerensky and the mechanical peacock"
+  },
+  {
+   "ad": "The Godfather",
+   "yil": 1972,
+   "yonetmen": "Francis Ford Coppola",
+   "not": "The baptism sequence"
+  }
+ ],
+ "yarin": "No lessons until the end of December; a review quiz will arrive every 2–3 days, and the lessons resume with Week 10 on January 4."
+}
