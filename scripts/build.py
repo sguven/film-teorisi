@@ -61,7 +61,7 @@ S = {
         "reading": "Okuma", "film_of_week": "Haftanın filmi", "pdf": "PDF olarak indir",
         "one": "Bugünün tek cümlesi", "questions": "Bugünün soruları",
         "hints": "Cevap ipuçları (önce kendin dene)", "analysis": "Analiz görevi",
-        "observe": "İzlerken dikkat et", "two_min": "", "terms": "Bugünün terimleri",
+        "observe": "Gözlem görevi", "two_min": "2 dakika", "watch": "İzlerken dikkat et", "terms": "Bugünün terimleri",
         "next_topic": "Sıradaki ders", "prev": "Önceki ders", "next": "Sonraki ders",
         "new_daily": "Yeni ders her gün ekleniyor", "archive": "Arşiv", "browse": "Bütün derslere göz at",
         "pager": "Ders gezinme", "week_days": "Bu haftanın günleri", "not_yet": "Henüz yayımlanmadı",
@@ -110,7 +110,7 @@ S = {
         "reading": "Reading", "film_of_week": "Film of the week", "pdf": "Download PDF (Turkish)",
         "one": "Today in one sentence", "questions": "Today’s questions",
         "hints": "Answer hints (try it yourself first)", "analysis": "Analysis task",
-        "observe": "Watch for this", "two_min": "", "terms": "Today’s terms",
+        "observe": "Observation exercise", "two_min": "2 minutes", "watch": "Watch for this", "terms": "Today’s terms",
         "next_topic": "Next up", "prev": "Previous lesson", "next": "Next lesson",
         "new_daily": "A new lesson is added every day", "archive": "Archive", "browse": "Browse all lessons",
         "pager": "Lesson navigation", "week_days": "Days of this week", "not_yet": "Not published yet",
@@ -425,6 +425,9 @@ def lesson_header(L, program, up, lang, latest=False):
             f'<h1>{esc(X["baslik"])}</h1><p class="date">{esc(when)}</p>{meta_html}</header>')
 
 
+NO_HOMEWORK_FROM = "2026-12-07"  # lessons from this date on: no homework (older pages stay as they were)
+
+
 def lesson_body(L, prev, nxt, program, ders_prefix, up, week_lessons, lang, latest=False):
     """Lesson content. ders_prefix: prefix of the path to lesson pages ("" from inside ders/, "ders/" from the root)."""
     s = S[lang]
@@ -450,8 +453,11 @@ def lesson_body(L, prev, nxt, program, ders_prefix, up, week_lessons, lang, late
         content.append(f'<section class="box box-accent"><h2>{esc(title)}</h2><ol>{items}</ol>{hints}</section>')
     if X.get("analiz"):
         content.append(f'<section class="box"><h2>{s["analysis"]}</h2>{X["analiz"]}</section>')
-    if X.get("gozlem"):
-        content.append(f'<section class="box"><h2>{s["observe"]}</h2>'
+    if X.get("gozlem") and L.get("tarih", "") >= NO_HOMEWORK_FROM:
+        # Since Dec 2026 there is no homework: gozlem is a one-line note, not a task.
+        content.append(f'<section class="box"><h2>{s["watch"]}</h2><p>{X["gozlem"]}</p></section>')
+    elif X.get("gozlem"):
+        content.append(f'<section class="box"><h2>{s["observe"]} <small class="muted-small">{s["two_min"]}</small></h2>'
                        f'<p>{X["gozlem"]}</p></section>')
     if X.get("terimler"):
         content.append(f"<h2>{s['terms']}</h2>" + terms_table(X["terimler"], lang))

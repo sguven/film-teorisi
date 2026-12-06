@@ -57,8 +57,10 @@ meaning is in the comments below.
 ```
 
 - `quiz[].dogru` is the index of the correct option and **starts at 0**.
-- No homework: lessons don't assign essays, analyses or projects. Practice is quiz-only (multiple choice,
-  true/false, fill-in-the-blank, matching, scene analysis, who-said-it), all as option questions.
+- No homework from 2026-12-07 (`NO_HOMEWORK_FROM` in `build.py`): lessons don't assign essays, analyses or
+  projects; practice is quiz-only (multiple choice, true/false, fill-in-the-blank, matching, scene analysis,
+  who-said-it), all as option questions. From that date `gozlem` is shown as "İzlerken dikkat et";
+  older pages render exactly as before.
 - `html`, `sorular`, `gozlem`, `tek_cumle` and `yarin` accept simple HTML (`<p> <b> <i> <ul> <ol> <li> <h3>`).
 - Fields that aren't defined are skipped. Terms and films are collected automatically into the
   glossary and film pages.
@@ -81,7 +83,7 @@ and other attributes are ignored by the converter, so the same file can be the e
   <section data-k="sorular"><h3>Bugünün 3 sorusu</h3><ol><li>…</li></ol></section>
   <section data-k="ipuclari"><h3>Cevap ipuçları</h3><ol><li>…</li></ol></section>   <!-- short answers to sorular -->
   <section data-k="gozlem"><h3>İzlerken dikkat et</h3><p>…</p></section>   <!-- one sentence, not a task -->
-  <!-- data-k="analiz" is legacy: no homework, essays or projects since Dec 2026 (old lessons still show it) -->
+  <!-- data-k="analiz" is legacy: no homework since Dec 2026 (older lessons keep it) -->
   <section data-k="terimler"><h3>Bugünün terimleri</h3><table>
     <tr><th>Türkçe</th><th>English</th><th>Tanım</th></tr>
     <tr><td data-orijinal="politique des auteurs">Yazar politikası</td><td><i>auteur policy</i></td><td>…</td></tr>
